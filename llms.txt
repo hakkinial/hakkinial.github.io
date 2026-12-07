@@ -102,3 +102,11 @@
 - [Son tüketim tarihi geçmiş gıda satılırsa ne olur?](https://hakkinial.github.io/kural/skt-gecmis-gida/)
 - [Suç şikâyeti nereye yapılır?](https://hakkinial.github.io/kural/sikayet-savcilik-kolluk/)
 - [Dolandırıcılık nedir, cezası nedir?](https://hakkinial.github.io/kural/dolandiricilik-tanim/)
+
+## Hesaplayıcılar
+- [Cayma hakkı son gün hesaplama](https://hakkinial.github.io/araclar/cayma-hakki-son-gun-hesaplama/)
+- [Sipariş teslim süresi hesaplama](https://hakkinial.github.io/araclar/siparis-teslim-suresi-hesaplama/)
+- [İade parası son gün hesaplama](https://hakkinial.github.io/araclar/iade-parasi-ne-zaman-yatar/)
+- [Kart itirazı son gün hesaplama](https://hakkinial.github.io/araclar/kredi-karti-itiraz-suresi-hesaplama/)
+- [Abonelik iadesi son gün](https://hakkinial.github.io/araclar/abonelik-iadesi-son-gun/)
+- [Hakem Heyeti mi, tüketici mahkemesi mi?](https://hakkinial.github.io/araclar/hakem-heyeti-mi-mahkeme-mi/)
