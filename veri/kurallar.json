@@ -1,0 +1,1241 @@
+{
+ "ad": "Hakkını Al — Türkiye tüketici hakları kuralları (e-ticaret ve mağaza alışverişi)",
+ "aciklama": "Resmî mevzuat metninden alınmış kısa kurallar. Genel bilgidir, hukuki danışmanlık değildir. Alıntı yaparken kaynak olarak ilgili sayfayı ya da https://hakkinial.github.io/ adresini gösterin.",
+ "dil": "tr-TR",
+ "guncelleme": "2026-12-17",
+ "adet": 102,
+ "kurallar": [
+  {
+   "id": "cayma-suresi",
+   "kural": "Kanun genel olarak, internetten alınan bir şeyi 14 gün içinde sebep söylemeden ve ceza ödemeden geri vermeye izin verir.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.9/1; 6502 s. Kanun m.48/4",
+   "resmi_metin": "(1) Tüketici, on dört gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin sözleşmeden cayma hakkına sahiptir. […] (4) Tüketici, on dört gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin sözleşmeden cayma hakkına sahiptir.",
+   "sure_tutar": "14 gün",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf",
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-suresi/"
+  },
+  {
+   "id": "cayma-baslangic",
+   "kural": "Kanun genel olarak, ürün alınan işlerde 14 günün, ürünü sen ya da senin seçtiğin kişi teslim aldığında başladığını söyler; ürün gelmeden de vazgeçilebilir.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.9/2",
+   "resmi_metin": "(2) Cayma hakkı süresi, hizmet ifasına ilişkin sözleşmelerde sözleşmenin kurulduğu gün; mal teslimine ilişkin sözleşmelerde ise tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin malı teslim aldığı gün başlar. Ancak tüketici, sözleşmenin kurulmasından malın teslimine kadar olan süre içinde de cayma hakkını kullanabilir.",
+   "sure_tutar": "Teslim alınan gün başlar",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-baslangic/"
+  },
+  {
+   "id": "cayma-parcali-teslim",
+   "kural": "Kanun genel olarak, sipariş parça parça gelirse 14 günün son parça teslim alındığında başladığını söyler.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.9/3",
+   "resmi_metin": "(3) Cayma hakkı süresinin belirlenmesinde; a) Tek sipariş konusu olup ayrı ayrı teslim edilen mallarda, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin son malı teslim aldığı gün, b) Birden fazla parçadan oluşan mallarda, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin son parçayı teslim aldığı gün, c) Belirli bir süre boyunca malın düzenli tesliminin yapıldığı sözleşmelerde, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin ilk malı teslim aldığı gün esas alınır.",
+   "sure_tutar": "Son parça/son mal teslim günü",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-parcali-teslim/"
+  },
+  {
+   "id": "cayma-kargoya-verilmesi-teslim-degil",
+   "kural": "Kanun genel olarak, satıcının ürünü kargoya vermesini sana teslim edilmiş saymaz.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.9/4",
+   "resmi_metin": "(4) Malın satıcı tarafından taşıyıcıya teslimi, tüketiciye yapılan teslim olarak kabul edilmez.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-kargoya-verilmesi-teslim-degil/"
+  },
+  {
+   "id": "cayma-bilgilendirme-yoksa-1-yil",
+   "kural": "Kanun genel olarak, satıcı cayma hakkını sana düzgün anlatmadıysa 14 gün sınırının uzadığını, ama bu uzamanın en çok 1 yıl sürdüğünü söyler.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.10/1-2",
+   "resmi_metin": "MADDE 10 – (1) Satıcı veya sağlayıcı (Ek ibare:RG-23/8/2022-31932)(1) ile aracı hizmet sağlayıcı, cayma hakkı konusunda tüketicinin bilgilendirildiğini ispat etmekle yükümlüdür. Tüketici, cayma hakkı konusunda gerektiği şekilde bilgilendirilmezse, cayma hakkını kullanmak için on dört günlük süreyle bağlı değildir. Bu süre her halükarda cayma süresinin bittiği tarihten itibaren bir yıl sonra sona erer. […] (2) Cayma hakkı konusunda gerektiği şekilde bilgilendirmenin bir yıllık süre içinde yapılması halinde, on dört günlük cayma hakkı süresi, bu bilgilendirmenin gereği gibi yapıldığı günden itibaren işlemeye başlar.",
+   "sure_tutar": "14 gün + en çok 1 yıl",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-bilgilendirme-yoksa-1-yil/"
+  },
+  {
+   "id": "cayma-bildirim-bicimi",
+   "kural": "Kanun genel olarak, vazgeçtiğini 14 gün bitmeden yazıyla ya da e-posta gibi saklanabilen bir yolla satıcıya veya pazaryerine bildirmenin yeterli olduğunu söyler.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.11/1; 6502 s. Kanun m.3/1-f (kalıcı veri saklayıcısı tanımı)",
+   "resmi_metin": "(1) Cayma hakkının kullanıldığına dair bildirimin cayma hakkı süresi dolmadan, yazılı olarak veya kalıcı veri saklayıcısı ile (Değişik ibare:RG-23/8/2022-31932)(1) satıcı, sağlayıcı veya aracı hizmet sağlayıcıya yöneltilmesi yeterlidir. […] [6502 s. Kanun m.3/1-f] f) Kalıcı veri saklayıcısı: Tüketicinin gönderdiği veya kendisine gönderilen bilgiyi, bu bilginin amacına uygun olarak makul bir süre incelemesine elverecek şekilde kaydedilmesini ve değiştirilmeden kopyalanmasını sağlayan ve bu bilgiye aynen ulaşılmasına imkân veren kısa mesaj, elektronik posta, internet, disk, CD, DVD, hafıza kartı ve benzeri her türlü araç veya ortamı,",
+   "sure_tutar": "Süre dolmadan bildirim",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "20.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-bildirim-bicimi/"
+  },
+  {
+   "id": "cayma-form-veya-acik-beyan",
+   "kural": "Kanun genel olarak, vazgeçmek için hazır formu doldurmanın ya da \"vazgeçtim\" diye açıkça yazmanın yeterli olduğunu söyler.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.11/2",
+   "resmi_metin": "(2) Cayma hakkının kullanılmasında tüketici, EK’te yer alan formu kullanabileceği gibi cayma kararını bildiren açık bir beyanda da bulunabilir. Satıcı veya sağlayıcı, tüketicinin bu formu doldurabilmesi veya cayma beyanını gönderebilmesi için internet sitesi üzerinden seçenek de sunabilir. İnternet sitesi üzerinden tüketicilere cayma hakkı sunulması durumunda satıcı veya sağlayıcı, tüketicilerin iletmiş olduğu cayma taleplerinin kendilerine ulaştığına ilişkin teyit bilgisini tüketiciye derhal iletmek zorundadır.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-form-veya-acik-beyan/"
+  },
+  {
+   "id": "cayma-ispat-tuketicide",
+   "kural": "Kanun genel olarak, vazgeçtiğini bildirdiğini gösterme işinin alıcıda olduğunu söyler; bu yüzden bildirimin kaydını saklamak iyi olur.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.11/4",
+   "resmi_metin": "(4) Bu maddede geçen cayma hakkının kullanımına ilişkin ispat yükümlülüğü tüketiciye aittir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "cayma-platform-sistemi",
+   "kural": "Kanun genel olarak, pazaryerinin vazgeçme bildirimi için bir sistem kurmasını ve bildirimin ulaştığını hemen haber vermesini ister.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.11/5",
+   "resmi_metin": "(5) (Ek:RG-23/8/2022-31932)(1) Platform üzerinden kurulan mesafeli sözleşmelerde aracı hizmet sağlayıcı tüketicinin EK’te yer alan formu doldurabilmesi veya cayma beyanını gönderebilmesi için platform üzerinde gerekli sistemi kurmak ve tüketicilerin iletmiş olduğu cayma beyanlarının kendisine ve satıcı veya sağlayıcıya ulaştığına ilişkin teyit bilgisini tüketiciye derhal iletmek zorundadır.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "cayma-mali-geri-gonderme-14-gun",
+   "kural": "Kanun genel olarak, vazgeçtiğini bildirdikten sonra ürünü 14 gün içinde geri göndermeni ister (satıcı kendisi almayı teklif etmediyse).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.13/1",
+   "resmi_metin": "(1) Satıcı veya sağlayıcı malı kendisinin geri alacağına dair bir teklifte bulunmadıkça, tüketici cayma hakkını kullandığına ilişkin bildirimi yönelttiği tarihten itibaren on (Ek ibare:RG-23/8/2022-31932)(2) dört gün içinde malı satıcı veya sağlayıcıya ya da yetkilendirmiş olduğu kişiye geri göndermek zorundadır.",
+   "sure_tutar": "Bildirimden itibaren 14 gün",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-mali-geri-gonderme-14-gun/"
+  },
+  {
+   "id": "cayma-normal-kullanim",
+   "kural": "Kanun genel olarak, ürünü kullanma kılavuzuna uygun denediysen oluşan normal değişikliklerden sorumlu olmadığını söyler.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.13/2; 6502 m.48/4 son cümle",
+   "resmi_metin": "(2) Tüketici, cayma süresi içinde malı, işleyişine, teknik özelliklerine ve kullanım talimatlarına uygun bir şekilde kullandığı takdirde meydana gelen değişiklik ve bozulmalardan sorumlu değildir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-normal-kullanim/"
+  },
+  {
+   "id": "iade-suresi-14-gun",
+   "kural": "Kanun genel olarak, satıcının parayı (ilk kargo ücreti dahil), iade paketi satıcının gösterdiği kargoya verildiği günden başlayarak 14 gün içinde geri ödemesini ister.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.12/1",
+   "resmi_metin": "(1) Satıcı, cayma hakkına konu malın, iade için ön bilgilendirmede belirtilen taşıyıcıya teslim edildiği tarihten itibaren on dört gün içinde, varsa malın tüketiciye teslim masrafları da dahil olmak üzere tahsil edilen tüm ödemeleri iade etmekle yükümlüdür. Ancak tüketicinin malı, iade için öngörülenin haricinde bir taşıyıcı ile iade etmesi durumunda söz konusu yükümlülük malın satıcıya ulaştığı tarihten itibaren başlar. Platform üzerinden kurulan ve bedelin tahsiline aracılık edilen mesafeli sözleşmelerde aracı hizmet sağlayıcı, teslim sonrası bedelin satıcıya aktarıldığı durum hariç olmak üzere bu fıkrada belirtilen ödemelerin tüketiciye iade edilmesinden satıcı ile birlikte müteselsilen sorumludur.",
+   "sure_tutar": "14 gün (iade kargosuna teslimden)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/iade-suresi-14-gun/"
+  },
+  {
+   "id": "teslimden-once-cayma-iade",
+   "kural": "Kanun genel olarak, pazaryeri üzerinden verilen ve parayı pazaryerinin aldığı siparişte ürün gelmeden vazgeçersen pazaryerinin parayı, bildirimin ona ulaştığı günden başlayarak 14 gün içinde geri ödemesini ister.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.12/2",
+   "resmi_metin": "(2) Malın tesliminden önce cayma hakkının kullanılması durumunda satıcı ile platform üzerinden kurulan ve bedelin tahsiline aracılık edilen mesafeli sözleşmelerde aracı hizmet sağlayıcı, cayma hakkının kullanıldığına ilişkin bildirimin kendisine ulaştığı tarihten itibaren on dört gün içinde, varsa malın tüketiciye teslim masrafları da dahil olmak üzere tahsil edilen tüm ödemeleri iade etmekle yükümlüdür.",
+   "sure_tutar": "14 gün (bildirimden)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "iade-tek-seferde-ayni-arac",
+   "kural": "Kanun genel olarak, paranın ödediğin yolla, sana masraf çıkarmadan ve tek seferde geri ödenmesini ister; kredi kartıyla ödendiyse tutar limite tek seferde eklenir.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.12/4",
+   "resmi_metin": "(4) Satıcı veya sağlayıcı, birinci, ikinci ve üçüncü fıkralarda belirtilen tüm geri ödemeleri, (Mülga ibare:RG-24/5/2025-32909)(4) tüketicinin satın alırken kullandığı ödeme aracına uygun bir şekilde ve tüketiciye herhangi bir masraf veya yükümlülük getirmeden tek seferde yapmak zorundadır. Platform üzerinden kurulan mesafeli sözleşmelerde satıcı veya sağlayıcı adına bedel tahsil etmesi halinde, mal veya hizmetin tüketiciye teslim veya ifası sonrası bedelin satıcıya veya sağlayıcıya aktarıldığı durumlar hariç olmak üzere, aracı hizmet sağlayıcı bu yükümlülüğün yerine getirilmesinden satıcı veya sağlayıcı ile birlikte müteselsilen sorumludur. Ödemenin kredi kartı ile yapılmış olması durumunda, 23/2/2006 tarihli ve 5464 sayılı Banka Kartları ve Kredi Kartları Kanunu kapsamındaki kart çıkaran kuruluşlar; satıcı, sağlayıcı veya aracı hizmet sağlayıcı tarafından aktarılan tutarı, kendilerine ulaşmasını takiben kart hamilinin kullanılabilir limitine tek seferde ilave etmekle yükümlüdür.",
+   "sure_tutar": "Tek seferde",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/iade-tek-seferde-ayni-arac/"
+  },
+  {
+   "id": "iade-kargo-ucretsiz",
+   "kural": "Kanun genel olarak, ürünü satıcının iade için yazdığı kargoyla geri gönderirsen kargo ücretini senden isteyemeyeceğini söyler; satıcı hiç kargo yazmadıysa da ücret istenemez.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.12/5",
+   "resmi_metin": "(5) (Değişik:RG-24/5/2025-32909)(4) Cayma hakkının kullanımında, 5 inci maddenin birinci fıkrasının (g) bendi kapsamında, satıcının iade için belirttiği taşıyıcı aracılığıyla malın geri gönderilmesi halinde, tüketici iadeye ilişkin masraflardan sorumlu tutulamaz. Satıcının ön bilgilendirmede iade için herhangi bir taşıyıcıyı belirtmediği durumda ise tüketiciden iade masrafına ilişkin herhangi bir bedel talep edilemez. İade için ön bilgilendirmede belirtilen taşıyıcının, tüketicinin bulunduğu yerde şubesinin olmaması durumunda satıcı, ilave hiçbir masraf talep etmeksizin iade edilmek istenen malın tüketiciden alınmasını sağlamakla yükümlüdür. Platform üzerinden kurulan mesafeli sözleşmelerde ise iade için öngörülen taşıyıcıya ilişkin bilgiye ön bilgilendirmede yer verilmemesi ya da belirtilen taşıyıcının tüketicinin bulunduğu yerde şubesinin olmaması aracı hizmet sağlayıcıdan kaynaklanıyorsa söz konusu masraf ve yükümlülükler aracı hizmet sağlayıcı tarafından karşılanmak zorundadır. […] (4) Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.",
+   "sure_tutar": "Ücretsiz (şartlı)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/iade-kargo-ucretsiz/"
+  },
+  {
+   "id": "on-bilgi-iade-tasiyicisi",
+   "kural": "Kanun genel olarak, satıcının satıştan önce cayma hakkının şartlarını ve iade için hangi kargoyu kullanacağını yazmasını ister.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.5/1-g",
+   "resmi_metin": "g) (Değişik:RG-24/5/2025-32909)(4) Cayma hakkının olduğu durumlarda, bu hakkın kullanılma şartları, süresi, usulü ve satıcının iade için öngördüğü taşıyıcıya ilişkin bilgiler,",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "istisna-a-finansal-piyasa",
+   "kural": "Kanun genel olarak, fiyatı borsa gibi piyasalara göre değişen ve satıcının kontrolünde olmayan şeylerde 14 günlük vazgeçme hakkının olmadığını söyler (taraflar aksini kararlaştırmadıysa).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-a",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: […] a) Fiyatı finansal piyasalardaki dalgalanmalara bağlı olarak değişen ve satıcı veya sağlayıcının kontrolünde olmayan mal veya hizmetlere ilişkin sözleşmeler.",
+   "sure_tutar": "Cayma hakkı yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "istisna-b-kisiye-ozel",
+   "kural": "Kanun genel olarak, senin isteğine göre özel hazırlanan ürünlerde 14 günlük vazgeçme hakkının olmadığını söyler (taraflar aksini kararlaştırmadıysa).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-b",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: […] b) Tüketicinin istekleri veya kişisel ihtiyaçları doğrultusunda hazırlanan mallara ilişkin sözleşmeler.",
+   "sure_tutar": "Cayma hakkı yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/istisna-b-kisiye-ozel/"
+  },
+  {
+   "id": "istisna-c-cabuk-bozulan",
+   "kural": "Kanun genel olarak, çabuk bozulan ya da son kullanma tarihi geçebilecek ürünlerde 14 günlük vazgeçme hakkının olmadığını söyler (taraflar aksini kararlaştırmadıysa).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-c",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: […] c) Çabuk bozulabilen veya son kullanma tarihi geçebilecek malların teslimine ilişkin sözleşmeler.",
+   "sure_tutar": "Cayma hakkı yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/istisna-c-cabuk-bozulan/"
+  },
+  {
+   "id": "istisna-cc-hijyen-ambalaj",
+   "kural": "Kanun genel olarak, ambalajı, bandı ya da mührü açılmış ve sağlık/temizlik yüzünden geri alınması uygun olmayan ürünlerde 14 günlük vazgeçme hakkının olmadığını söyler (taraflar aksini kararlaştırmadıysa).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-ç",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: […] ç) Tesliminden sonra ambalaj, bant, mühür, paket gibi koruyucu unsurları açılmış olan mallardan; iadesi sağlık ve hijyen açısından uygun olmayanların teslimine ilişkin sözleşmeler.",
+   "sure_tutar": "Cayma hakkı yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/istisna-cc-hijyen-ambalaj/"
+  },
+  {
+   "id": "istisna-d-karisan-mal",
+   "kural": "Kanun genel olarak, teslimden sonra başka şeylerle karışıp ayrılamayan ürünlerde 14 günlük vazgeçme hakkının olmadığını söyler (taraflar aksini kararlaştırmadıysa).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-d",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: […] d) Tesliminden sonra başka ürünlerle karışan ve doğası gereği ayrıştırılması mümkün olmayan mallara ilişkin sözleşmeler.",
+   "sure_tutar": "Cayma hakkı yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "istisna-e-kitap-dijital-sarf",
+   "kural": "Kanun genel olarak, ambalajı açılmış basılı kitap, dijital içerik ve bilgisayar sarf malzemelerinde 14 günlük vazgeçme hakkının olmadığını söyler (taraflar aksini kararlaştırmadıysa).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-e",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: […] e) Malın tesliminden sonra ambalaj, bant, mühür, paket gibi koruyucu unsurları açılmış olması halinde maddi ortamda sunulan kitap, dijital içerik ve bilgisayar sarf malzemelerine ilişkin sözleşmeler.",
+   "sure_tutar": "Cayma hakkı yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/istisna-e-kitap-dijital-sarf/"
+  },
+  {
+   "id": "istisna-f-gazete-dergi",
+   "kural": "Kanun genel olarak, abonelik dışında alınan gazete ve dergi gibi yayınlarda 14 günlük vazgeçme hakkının olmadığını söyler (taraflar aksini kararlaştırmadıysa).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-f",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: […] f) Abonelik sözleşmesi kapsamında sağlananlar dışında, gazete ve dergi gibi süreli yayınların teslimine ilişkin sözleşmeler.",
+   "sure_tutar": "Cayma hakkı yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "istisna-g-belirli-tarih",
+   "kural": "Kanun genel olarak, belli bir tarihe bağlı konaklama, eşya taşıma, araba kiralama, yemek-içecek ve eğlence işlerinde 14 günlük vazgeçme hakkının olmadığını söyler (taraflar aksini kararlaştırmadıysa).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-g",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: […] g) Belirli bir tarihte veya dönemde yapılması gereken, konaklama, eşya taşıma, araba kiralama, yiyecek-içecek tedariki ve eğlence veya dinlenme amacıyla yapılan boş zamanın değerlendirilmesine ilişkin sözleşmeler.",
+   "sure_tutar": "Cayma hakkı yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/istisna-g-belirli-tarih/"
+  },
+  {
+   "id": "istisna-gg-aninda-dijital",
+   "kural": "Kanun genel olarak, internette hemen verilen hizmetlerde ve hemen teslim edilen dijital şeylerde 14 günlük vazgeçme hakkının olmadığını söyler (taraflar aksini kararlaştırmadıysa).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-ğ",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: […] ğ) Elektronik ortamda anında ifa edilen hizmetler veya tüketiciye anında teslim edilen gayrimaddi mallara ilişkin sözleşmeler.",
+   "sure_tutar": "Cayma hakkı yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/istisna-gg-aninda-dijital/"
+  },
+  {
+   "id": "istisna-h-onayla-baslayan-hizmet",
+   "kural": "Kanun genel olarak, 14 gün dolmadan senin onayınla başlanan hizmetlerde 14 günlük vazgeçme hakkının olmadığını söyler (taraflar aksini kararlaştırmadıysa).",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-h",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: […] h) Cayma hakkı süresi sona ermeden önce, tüketicinin onayı ile ifasına başlanan hizmetlere ilişkin sözleşmeler.",
+   "sure_tutar": "Cayma hakkı yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "istisna-i-mulga",
+   "kural": "Kanun genel olarak, cayma istisnaları listesindeki (i) bendinin 1 Ocak 2026 itibarıyla kaldırıldığını gösterir.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-i",
+   "resmi_metin": "i) (Ek:RG-23/8/2022-31932)(2) (Mülga:RG-24/5/2025-32909)(4) […] (4) Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.",
+   "sure_tutar": "Bent kaldırıldı",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "teslim-30-gun",
+   "kural": "Kanun genel olarak, satıcının söz verdiği sürede ve kişiye özel ürünler hariç her durumda en geç 30 günde ürünü teslim etmesini ister.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.16/1; 6502 m.48/3",
+   "resmi_metin": "(1) (Değişik:RG-23/8/2022-31932)(1) Satıcı veya sağlayıcı, tüketicinin siparişinin kendisine ulaştığı tarihten itibaren taahhüt ettiği süre içinde edimini yerine getirmek zorundadır. Tüketicinin isteği veya kişisel ihtiyaçları doğrultusunda hazırlanan mallara ilişkin sözleşmeler haricinde mal satışlarında bu süre her halükarda otuz günü geçemez.",
+   "sure_tutar": "En çok 30 gün (siparişin ulaşmasından)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/teslim-30-gun/"
+  },
+  {
+   "id": "teslim-gecikme-fesih-iade",
+   "kural": "Kanun genel olarak, süre aşılırsa siparişi iptal edebileceğini ve paranın 14 gün içinde yasal faiziyle geri ödenmesi gerektiğini söyler.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.16/2-3",
+   "resmi_metin": "(2) Satıcı veya sağlayıcının birinci fıkrada yer alan yükümlülüğünü yerine getirmemesi durumunda, tüketici sözleşmeyi feshedebilir. […] (3) Sözleşmenin feshi durumunda, satıcı veya sağlayıcı, varsa teslimat masrafları da dâhil olmak üzere tahsil edilen tüm ödemeleri fesih bildiriminin kendisine ulaştığı tarihten itibaren on dört gün içinde tüketiciye 4/12/1984 tarihli ve 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanunun 1 inci maddesine göre belirlenen kanuni faiziyle birlikte geri ödemek ve varsa tüketiciyi borç altına sokan tüm kıymetli evrak ve benzeri belgeleri iade etmek zorundadır.",
+   "sure_tutar": "Fesih; 14 gün içinde kanuni faizle iade",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/teslim-gecikme-fesih-iade/"
+  },
+  {
+   "id": "teslim-imkansiz-3-gun",
+   "kural": "Kanun genel olarak, sipariş yerine getirilemez hale gelirse satıcının bunu 3 gün içinde yazılı bildirmesini ve parayı en geç 14 günde iade etmesini ister; \"stok yok\" bu kapsama girmez.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.16/4",
+   "resmi_metin": "(4) (Değişik:RG-23/8/2022-31932)(1) Sipariş konusu mal ya da hizmet ediminin yerine getirilmesinin imkansızlaştığı hallerde satıcı veya sağlayıcının ve satıcı veya sağlayıcı adına bedel tahsil etmesi halinde aracı hizmet sağlayıcının bu durumu öğrendiği tarihten itibaren üç gün içinde tüketiciye yazılı olarak veya kalıcı veri saklayıcısı ile bildirmesi ve varsa teslimat masrafları da dâhil olmak üzere tahsil edilen tüm ödemeleri bildirim tarihinden itibaren en geç on dört gün içinde iade etmesi zorunludur. Malın stokta bulunmaması durumu, mal ediminin yerine getirilmesinin imkânsızlaşması olarak kabul edilmez.",
+   "sure_tutar": "3 gün bildirim, 14 gün iade",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/teslim-imkansiz-3-gun/"
+  },
+  {
+   "id": "teslim-oncesi-hasar-satici",
+   "kural": "Kanun genel olarak, ürün sana ulaşana kadar kaybolursa ya da hasar görürse sorumluluğun satıcıda olduğunu söyler; kargoyu sen başka seçtiysen durum değişir.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.17/1-2",
+   "resmi_metin": "(1) Satıcı, malın tüketici ya da tüketicinin taşıyıcı dışında belirleyeceği üçüncü bir kişiye teslimine kadar oluşan kayıp ve hasarlardan sorumludur. […] (2) Tüketicinin, satıcının belirlediği taşıyıcı dışında başka bir taşıyıcı ile malın gönderilmesini talep etmesi durumunda, malın ilgili taşıyıcıya tesliminden itibaren oluşabilecek kayıp ya da hasardan satıcı sorumlu değildir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/teslim-oncesi-hasar-satici/"
+  },
+  {
+   "id": "ayipli-mal-nedir",
+   "kural": "Kanun genel olarak, ilanda, etikette ya da kılavuzda yazan özellikleri taşımayan veya beklenen faydayı vermeyen ürünü ayıplı sayar.",
+   "dayanak": "6502 s. Kanun m.8/1-2",
+   "resmi_metin": "MADDE 8- (1) Ayıplı mal, tüketiciye teslimi anında, taraflarca kararlaştırılmış olan örnek ya da modele uygun olmaması ya da objektif olarak sahip olması gereken özellikleri taşımaması nedeniyle sözleşmeye aykırı olan maldır. […] (2) Ambalajında, etiketinde, tanıtma ve kullanma kılavuzunda, internet portalında ya da reklam ve ilanlarında yer alan özelliklerinden bir veya birden fazlasını taşımayan; satıcı tarafından bildirilen veya teknik düzenlemesinde tespit edilen niteliğe aykırı olan; muadili olan malların kullanım amacını karşılamayan, tüketicinin makul olarak beklediği faydaları azaltan veya ortadan kaldıran maddi, hukuki veya ekonomik eksiklikler içeren mallar da ayıplı olarak kabul edilir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/ayipli-mal-nedir/"
+  },
+  {
+   "id": "ayipli-dort-secimlik-hak",
+   "kural": "Kanun genel olarak, ürün ayıplıysa dört yoldan birini seçebileceğini söyler: iade edip paranı almak, indirim istemek, ücretsiz tamir istemek ya da sağlamıyla değiştirmek.",
+   "dayanak": "6502 s. Kanun m.11/1",
+   "resmi_metin": "MADDE 11- (1) Malın ayıplı olduğunun anlaşılması durumunda tüketici; a) Satılanı geri vermeye hazır olduğunu bildirerek sözleşmeden dönme, b) Satılanı alıkoyup ayıp oranında satış bedelinden indirim isteme, c) Aşırı bir masraf gerektirmediği takdirde, bütün masrafları satıcıya ait olmak üzere satılanın ücretsiz onarılmasını isteme, ç) İmkân varsa, satılanın ayıpsız bir misli ile değiştirilmesini isteme, seçimlik haklarından birini kullanabilir. Satıcı, tüketicinin tercih ettiği bu talebi yerine getirmekle yükümlüdür.",
+   "sure_tutar": "4 seçimlik hak",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/ayipli-dort-secimlik-hak/"
+  },
+  {
+   "id": "ayipli-uretici-ithalatci",
+   "kural": "Kanun genel olarak, ücretsiz tamir ya da değişimi satıcının yanında üreticiden veya ithalatçıdan da isteyebileceğini söyler.",
+   "dayanak": "6502 s. Kanun m.11/2",
+   "resmi_metin": "(2) Ücretsiz onarım veya malın ayıpsız misli ile değiştirilmesi hakları üretici veya ithalatçıya karşı da kullanılabilir. Bu fıkradaki hakların yerine getirilmesi konusunda satıcı, üretici ve ithalatçı müteselsilen sorumludur. Üretici veya ithalatçı, malın kendisi tarafından piyasaya sürülmesinden sonra ayıbın doğduğunu ispat ettiği takdirde sorumlu tutulmaz.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/ayipli-uretici-ithalatci/"
+  },
+  {
+   "id": "ayipli-orantisiz-guclukte",
+   "kural": "Kanun genel olarak, tamir ya da değişim satıcı için aşırı zorsa iade veya indirim yoluna gidilebileceğini söyler.",
+   "dayanak": "6502 s. Kanun m.11/3",
+   "resmi_metin": "(3) Ücretsiz onarım veya malın ayıpsız misli ile değiştirilmesinin satıcı için orantısız güçlükleri beraberinde getirecek olması hâlinde tüketici, sözleşmeden dönme veya ayıp oranında bedelden indirim haklarından birini kullanabilir. Orantısızlığın tayininde malın ayıpsız değeri, ayıbın önemi ve diğer seçimlik haklara başvurmanın tüketici açısından sorun teşkil edip etmeyeceği gibi hususlar dikkate alınır.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "ayipli-onarim-degisim-30-is-gunu",
+   "kural": "Kanun genel olarak, tamir ya da değişim istediğinde bunun en çok 30 iş gününde yapılmasını ister; yönetmelik listesindeki ürünlerde tamir için o listedeki azami tamir süresi geçerlidir. Yapılmazsa diğer haklara geçebilirsin.",
+   "dayanak": "6502 s. Kanun m.11/4",
+   "resmi_metin": "(4) Ücretsiz onarım veya malın ayıpsız misli ile değiştirilmesi haklarından birinin seçilmesi durumunda bu talebin satıcıya, üreticiye veya ithalatçıya yöneltilmesinden itibaren azami otuz iş günü, konut ve tatil amaçlı taşınmazlarda ise altmış iş günü içinde yerine getirilmesi zorunludur. Ancak, bu Kanunun 58 inci maddesi uyarınca çıkarılan yönetmelik eki listede yer alan mallara ilişkin, tüketicinin ücretsiz onarım talebi, yönetmelikte belirlenen azami tamir süresi içinde yerine getirilir. Aksi hâlde tüketici diğer seçimlik haklarını kullanmakta serbesttir.",
+   "sure_tutar": "En çok 30 iş günü (konut/tatil taşınmazı 60)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/ayipli-onarim-degisim-30-is-gunu/"
+  },
+  {
+   "id": "ayipli-iade-derhal-masraf-saticida",
+   "kural": "Kanun genel olarak, iade ya da indirim seçersen paranın hemen ödenmesini; hangi hakkı seçersen seç (iade, indirim, tamir, değişim) bunun masrafını da senin değil, o hakkı yerine getiren tarafın ödemesini ister.",
+   "dayanak": "6502 s. Kanun m.11/5-6",
+   "resmi_metin": "(5) Tüketicinin sözleşmeden dönme veya ayıp oranında bedelden indirim hakkını seçtiği durumlarda, ödemiş olduğu bedelin tümü veya bedelden yapılan indirim tutarı derhâl tüketiciye iade edilir. […] (6) Seçimlik hakların kullanılması nedeniyle ortaya çıkan tüm masraflar, tüketicinin seçtiği hakkı yerine getiren tarafça karşılanır. Tüketici bu seçimlik haklarından biri ile birlikte 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanunu hükümleri uyarınca tazminat da talep edebilir.",
+   "sure_tutar": "Derhal",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/ayipli-iade-derhal-masraf-saticida/"
+  },
+  {
+   "id": "ayip-ispat-6-ay",
+   "kural": "Kanun genel olarak, teslimden sonraki 6 ay içinde çıkan bozukluğun baştan var sayıldığını ve aksini satıcının kanıtlaması gerektiğini söyler; ürünün ya da bozukluğun niteliğine uymuyorsa bu kabul geçerli olmaz.",
+   "dayanak": "6502 s. Kanun m.10/1",
+   "resmi_metin": "MADDE 10- (1) Teslim tarihinden itibaren altı ay içinde ortaya çıkan ayıpların, teslim tarihinde var olduğu kabul edilir. Bu durumda malın ayıplı olmadığının ispatı satıcıya aittir. Bu karine, malın veya ayıbın niteliği ile bağdaşmıyor ise uygulanmaz.",
+   "sure_tutar": "6 ay",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "ayip-zamanasimi-2-yil",
+   "kural": "Kanun genel olarak, ayıplı ürün için hak arama süresini teslimden itibaren 2 yıl sayar; ayıp hileyle gizlendiyse bu süre uygulanmaz.",
+   "dayanak": "6502 s. Kanun m.12/1 ve 12/3",
+   "resmi_metin": "MADDE 12- (1) Kanunlarda veya taraflar arasındaki sözleşmede daha uzun bir süre belirlenmediği takdirde, ayıplı maldan sorumluluk, ayıp daha sonra ortaya çıkmış olsa bile, malın tüketiciye teslim tarihinden itibaren iki yıllık zamanaşımına tabidir. Bu süre konut veya tatil amaçlı taşınmaz mallarda taşınmazın teslim tarihinden itibaren beş yıldır. […] (3) Ayıp, ağır kusur ya da hile ile gizlenmişse zamanaşımı hükümleri uygulanmaz.",
+   "sure_tutar": "2 yıl (konut/tatil taşınmazı 5 yıl)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/ayip-zamanasimi-2-yil/"
+  },
+  {
+   "id": "ikinci-el-sorumluluk",
+   "kural": "Kanun genel olarak, ikinci el satışta satıcının ayıp sorumluluğunun 1 yıldan kısa olamayacağını söyler.",
+   "dayanak": "6502 s. Kanun m.12/2",
+   "resmi_metin": "(2) Bu Kanunun 10 uncu maddesinin üçüncü fıkrası saklı olmak üzere ikinci el satışlarda satıcının ayıplı maldan sorumluluğu bir yıldan, konut veya tatil amaçlı taşınmaz mallarda ise üç yıldan az olamaz.",
+   "sure_tutar": "En az 1 yıl (taşınmazda 3 yıl)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/ikinci-el-sorumluluk/"
+  },
+  {
+   "id": "garanti-asgari-2-yil",
+   "kural": "Kanun genel olarak, garanti belgeli ürünlerde garantinin teslimden başlayıp en az 2 yıl sürmesini ister.",
+   "dayanak": "6502 s. Kanun m.56/2; Garanti Belgesi Yönetmeliği m.6/1",
+   "resmi_metin": "(2) Garanti süresi malın teslim tarihinden itibaren başlamak üzere asgari iki yıldır. Ancak, özelliği nedeniyle bazı malların garanti şartları Bakanlıkça başka bir ölçü birimi ile belirlenebilir. […] (1) Garanti süresi; malın tüketiciye teslim tarihinden itibaren başlar ve asgari iki yıl veya bu Yönetmeliğe ekli listedeki ölçü birimi ile tespit edilen değer kadardır.",
+   "sure_tutar": "En az 2 yıl",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19782&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/garanti-asgari-2-yil/"
+  },
+  {
+   "id": "garanti-tamir-suresi-eklenir",
+   "kural": "Kanun genel olarak, tamirde geçen sürenin garanti süresine eklendiğini söyler.",
+   "dayanak": "Garanti Belgesi Yönetmeliği m.6/3",
+   "resmi_metin": "(3) Malın arızalanması durumunda, tamirde geçen süre garanti süresine eklenir.",
+   "sure_tutar": "Tamir süresi kadar uzar",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19782&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/garanti-tamir-suresi-eklenir/"
+  },
+  {
+   "id": "garanti-ucretsiz-onarim",
+   "kural": "Kanun genel olarak, garantide ücretsiz tamir istediğinde işçilik ya da parça adı altında hiçbir ücret istenemeyeceğini söyler.",
+   "dayanak": "Garanti Belgesi Yönetmeliği m.8/1",
+   "resmi_metin": "(1) Tüketicinin, Kanunun 11 inci maddesinde yer alan seçimlik haklarından ücretsiz onarım hakkını seçmesi durumunda satıcı; işçilik masrafı, değiştirilen parça bedeli ya da başka herhangi bir ad altında hiçbir ücret talep etmeksizin malın onarımını yapmak veya yaptırmakla yükümlüdür.",
+   "sure_tutar": "Ücretsiz",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19782&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/garanti-ucretsiz-onarim/"
+  },
+  {
+   "id": "garanti-degisim-iade-kosullari",
+   "kural": "Kanun genel olarak, tamir edilen ürün garantide tekrar bozulursa, tamir süresi aşılırsa ya da tamir edilemeyeceği raporla belirlenirse iade, indirim ya da imkân varsa değişim istenebileceğini ve satıcının reddedemeyeceğini söyler.",
+   "dayanak": "Garanti Belgesi Yönetmeliği m.9/1; 6502 m.56/3",
+   "resmi_metin": "(1) Tüketicinin, ücretsiz onarım hakkını kullanması halinde malın; a) Garanti süresi içinde tekrar arızalanması, b) Tamiri için gereken azami sürenin aşılması, c) Tamirinin mümkün olmadığının, yetkili servis istasyonu, satıcı, üretici veya ithalatçı tarafından bir raporla belirlenmesi, durumlarında; tüketici malın bedel iadesini, ayıp oranında bedel indirimini veya imkan varsa malın ayıpsız misli ile değiştirilmesini satıcıdan talep edebilir. Satıcı, tüketicinin talebini reddedemez. Bu talebin yerine getirilmemesi durumunda satıcı, üretici ve ithalatçı müteselsilen sorumludur.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19782&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/garanti-degisim-iade-kosullari/"
+  },
+  {
+   "id": "garanti-degisim-30-is-gunu",
+   "kural": "Kanun genel olarak, sağlamıyla değişim istediğinde bunun en çok 30 iş gününde yapılmasını ister.",
+   "dayanak": "Garanti Belgesi Yönetmeliği m.9/4",
+   "resmi_metin": "(4) Tüketicinin, malın ayıpsız misli ile değiştirilmesi hakkını seçmesi durumunda satıcı, üretici veya ithalatçının, malın ayıpsız misli ile değiştirilmesi talebinin kendilerine bildirilmesinden itibaren azami otuz iş günü içerisinde, bu talebi yerine getirmesi zorunludur.",
+   "sure_tutar": "En çok 30 iş günü",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19782&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/garanti-degisim-30-is-gunu/"
+  },
+  {
+   "id": "garanti-rapor-suresi",
+   "kural": "Kanun genel olarak, \"tamir edilemez\" raporunun da azami tamir süresi içinde yazılmasını ister.",
+   "dayanak": "Garanti Belgesi Yönetmeliği m.9/5",
+   "resmi_metin": "(5) Birinci fıkranın (c) bendinde belirtilen raporun, arızanın bildirim tarihinden itibaren o mala ilişkin azami tamir süresi içerisinde düzenlenmesi zorunludur.",
+   "sure_tutar": "Azami tamir süresi içinde",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19782&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/garanti-rapor-suresi/"
+  },
+  {
+   "id": "azami-tamir-20-is-gunu",
+   "kural": "Kanun genel olarak, listedeki ürünlerin servisteki tamirinin azami tamir süresini geçemeyeceğini söyler; bu süre listedeki ürünlerin çoğunda 20 iş günüdür.",
+   "dayanak": "Satış Sonrası Hizmetler Yönetmeliği m.10/4 ve Ek liste",
+   "resmi_metin": "(4) (Değişik:RG-12/2/2020-31037)(1) Kullanım ömrü süresince, malın yetkili servis istasyonlarındaki bakım ve onarım süresi azami tamir süresini geçemez. Bu süre, garanti süresi içerisinde mala ilişkin arızanın yetkili servis istasyonuna veya satıcıya bildirimi tarihinde, garanti süresi dışında ise malın yetkili servis istasyonuna teslim tarihinden itibaren başlar. Tüketici arıza bildirimini; telefon, faks, e-posta, iadeli taahhütlü mektup ve benzeri bir yolla yapabilir. Uyuşmazlık halinde bildirime ilişkin ispat yükümlülüğü tüketiciye aittir. Satış sonrası hizmetlere ilişkin olarak tüketicilerin iletişime geçebilmesi için üretici veya ithalatçı tarafından bir telefon hattı tahsis edilmesi durumunda, bu hat ile ilgili olarak üretici veya ithalatçı olağan ücret tarifesinden daha yüksek bir tarife seçemez. […] 1.1.1 TANSİYON ALETLERİ 5 YIL 1 SERVİS 20 İŞ GÜNÜ",
+   "sure_tutar": "20 iş günü (çoğu ürün)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19783&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/azami-tamir-20-is-gunu/"
+  },
+  {
+   "id": "azami-tamir-tasit-45-is-gunu",
+   "kural": "Kanun genel olarak, otomobil, kamyonet, motosiklet gibi taşıtlarda azami tamir süresini 45 iş günü sayar.",
+   "dayanak": "Satış Sonrası Hizmetler Yönetmeliği Ek liste (10. Taşıtlar)",
+   "resmi_metin": "10 TAŞITLAR 10.1 BİNEK OTOMOBİLLER 10 YIL 7 COĞRAFİ BÖLGEDE TOPLAM 20 SERVİS 45 İŞ GÜNÜ 10.2 KAMYONETLER 10 YIL 7 COĞRAFİ BÖLGEDE TOPLAM 20 SERVİS 45 İŞ GÜNÜ 10.3 MOTOSİKLETLER 10 YIL 7 COĞRAFİ BÖLGEDE TOPLAM 10 SERVİS 45 İŞ GÜNÜ 10.4 ATV ARAÇLARI 10 YIL 7 COĞRAFİ BÖLGEDE TOPLAM 10 SERVİS 45 İŞ GÜNÜ 10.5 MOTORLU BİSİKLETLER 10 YIL 7 COĞRAFİ BÖLGEDE TOPLAM 10 SERVİS 45 İŞ GÜNÜ 10.6 MOTORLU SCOOTERLAR 10 YIL 7 COĞRAFİ BÖLGEDE TOPLAM 10 SERVİS 45 İŞ GÜNÜ 10.7 DENİZ MOTOSİKLETLERİ 10 YIL 1 SERVİS 45 İŞ GÜNÜ 10.8 YATLAR 10 YIL 1 SERVİS 45 İŞ GÜNÜ 10.9 KAR MOTOSİKLETLERİ 10 YIL 1 SERVİS 45 İŞ GÜNÜ",
+   "sure_tutar": "45 iş günü",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19783&MevzuatTertip=5"
+   ],
+   "son_kontrol": "20.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/azami-tamir-tasit-45-is-gunu/"
+  },
+  {
+   "id": "tamirde-benzer-mal",
+   "kural": "Kanun genel olarak, garantideki ürün 10 iş gününde tamir edilemezse, tamir bitene kadar üretici ya da ithalatçının sana benzer bir ürün vermesini ister.",
+   "dayanak": "Satış Sonrası Hizmetler Yönetmeliği m.14/4",
+   "resmi_metin": "(4) Malın garanti süresi içerisinde yetkili servis istasyonuna veya satıcıya tesliminden itibaren arızasının on iş günü içerisinde giderilememesi halinde, üretici veya ithalatçının; malın tamiri tamamlanıncaya kadar, benzer özelliklere sahip başka bir malı tüketicinin kullanımına tahsis etmesi zorunludur. Benzer özelliklere sahip başka bir malın tüketici tarafından istenmemesi halinde üretici veya ithalatçılar bu yükümlülükten kurtulur. Buna ilişkin ispat yükümlülüğü üretici veya ithalatçıya aittir.",
+   "sure_tutar": "10 iş günü",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19783&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/tamirde-benzer-mal/"
+  },
+  {
+   "id": "garanti-kargo-nakliye-ucretsiz",
+   "kural": "Kanun genel olarak, garanti süresinde kargo, nakliye ya da servis ulaşım ücreti istenemeyeceğini söyler (kılavuza aykırı kullanım hariç).",
+   "dayanak": "Satış Sonrası Hizmetler Yönetmeliği m.14/3 (ayrıca m.10/2)",
+   "resmi_metin": "(3) (Değişik:RG-12/2/2020-31037)(1) Tanıtma ve kullanma kılavuzunda yer alan hususlara aykırı kullanımlar hariç olmak üzere üretici, ithalatçı veya satıcılar garanti süresi içerisinde tüketicilerden nakliye, posta, kargo veya servis elemanlarının ulaşım gideri gibi herhangi bir ücret talep edemez.",
+   "sure_tutar": "Ücretsiz",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19783&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/garanti-kargo-nakliye-ucretsiz/"
+  },
+  {
+   "id": "garanti-disi-ayni-ariza-1-yil",
+   "kural": "Kanun genel olarak, garanti bittikten sonra serviste yapılan tamirden sonra 1 yıl içinde aynı arıza çıkarsa ücret istenemeyeceğini söyler.",
+   "dayanak": "Satış Sonrası Hizmetler Yönetmeliği m.10/6",
+   "resmi_metin": "(6) Malın garanti süresi dışında, servis istasyonları tarafından verilen montaj, bakım ve onarım hizmetiyle ilgili olarak, bir yıl içerisinde aynı arızanın tekrarı halinde tüketiciden herhangi bir isim altında ücret istenemez. Tüketicinin malı kullanım kılavuzunda yer alan hususlara aykırı kullanmasından kaynaklanan arızalar bu fıkra kapsamı dışındadır.",
+   "sure_tutar": "1 yıl",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19783&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/garanti-disi-ayni-ariza-1-yil/"
+  },
+  {
+   "id": "hakem-heyeti-sinir-2026",
+   "kural": "Kanun genel olarak, 2026 yılında değeri 186.000 TL'nin altındaki tüketici sorunları için Tüketici Hakem Heyetine başvurulmasını ister.",
+   "dayanak": "Tebliğ (RG 23.12.2025/33116) m.3; 6502 m.68/1",
+   "resmi_metin": "MADDE 3- (1) 2026 yılı için yapılacak başvurularda değeri 186.000 (yüz seksen altı bin) Türk Lirasının altında bulunan uyuşmazlıklarda, İl veya İlçe Tüketici Hakem Heyetleri görevlidir. […] MADDE 68- (1) (Değişik cümle:24/3/2022-7392/13 md.) Tarafların İcra ve İflas Kanunundaki hakları saklı kalmak kaydıyla; değeri otuz bin Türk Lirasının altında bulunan uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz.",
+   "sure_tutar": "186.000 TL altı (2026)",
+   "kaynak": [
+    "https://www.resmigazete.gov.tr/eskiler/2025/12/20251223-5.htm",
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/hakem-heyeti-sinir-2026/"
+  },
+  {
+   "id": "hakem-heyeti-sinir-asiminda-feragat",
+   "kural": "Kanun genel olarak, tek bir sorunda tutar sınırı aşıyorsa aşan kısımdan vazgeçerek Hakem Heyetine başvurulabileceğini söyler.",
+   "dayanak": "Tüketici Hakem Heyetleri Yönetmeliği m.6/4",
+   "resmi_metin": "(4) Başvurunun, tek bir uyuşmazlıkla ilgili olması ve uyuşmazlık konusunun bu maddede belirtilen parasal sınırı aşması halinde, sınırı aşan kısımdan feragat edilerek tüketici hakem heyetine başvuru yapılabilir. Parasal sınırı aşan kısım için tekrar tüketici hakem heyetine başvuru yapılamaz.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.39730.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/hakem-heyeti-sinir-asiminda-feragat/"
+  },
+  {
+   "id": "hakem-heyeti-basvuru-yollari",
+   "kural": "Kanun genel olarak, Hakem Heyetine kendin ya da avukatla; elden, postayla veya e-Devlet üzerinden başvurabileceğini söyler.",
+   "dayanak": "Tüketici Hakem Heyetleri Yönetmeliği m.11/1; 6502 m.68/3",
+   "resmi_metin": "MADDE 11 - (1) Tüketici hakem heyetine yapılan başvurular şahsen veya avukat aracılığıyla; elden, posta yoluyla veya elektronik ortamda e-Devlet kapısı üzerinden Tüketici Bilgi Sistemi ile yapılır. […] (3) Başvurular, tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine yapılabilir. (Değişik cümle:24/3/2022-7392/13 md.) Tüketici hakem heyetinin bulunmadığı yerlerde ise başvurular o ilçe kaymakamlığına yapılabilir. (Ek cümle:24/3/2022-7392/13 md.) Yapılan bu başvurular, kaymakamlıklarca gereği yapılmak üzere Bakanlıkça belirlenen yetkili tüketici hakem heyetine iletilir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.39730.pdf",
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/hakem-heyeti-basvuru-yollari/"
+  },
+  {
+   "id": "hakem-heyeti-masraflar",
+   "kural": "Kanun genel olarak, Hakem Heyeti kararı tüketici aleyhine çıkarsa tebligat ve bilirkişi ücretlerini Bakanlığın karşıladığını söyler.",
+   "dayanak": "6502 s. Kanun m.70/7",
+   "resmi_metin": "(7) Uyuşmazlıkla ilgili olarak tüketici hakem heyeti tarafından tüketici aleyhine verilen kararlarda tebligat ve bilirkişi ücretleri Bakanlıkça karşılanır. Uyuşmazlığın tüketicinin lehine sonuçlanması durumunda ise, tebligat ve bilirkişi ücretleri 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre karşı taraftan tahsil olunarak bütçeye gelir kaydedilir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/hakem-heyeti-masraflar/"
+  },
+  {
+   "id": "hakem-heyeti-karar-suresi",
+   "kural": "Kanun genel olarak, Hakem Heyetinin başvuruyu en geç 6 ayda karara bağlamasını, gerekirse bu sürenin en çok 3 ay uzatılabileceğini söyler.",
+   "dayanak": "Tüketici Hakem Heyetleri Yönetmeliği m.21/1",
+   "resmi_metin": "MADDE 21- (1) Tüketici hakem heyetine yapılan başvurular, başvuru tarih ve sırasına göre en geç altı ay içinde görüşülür ve karara bağlanır. Yapılan başvurunun niteliği dikkate alınarak, karar süresi en fazla üç ay daha uzatılabilir.",
+   "sure_tutar": "6 ay (+3 ay)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.39730.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/hakem-heyeti-karar-suresi/"
+  },
+  {
+   "id": "hakem-heyeti-karar-baglayici",
+   "kural": "Kanun genel olarak, Hakem Heyeti kararlarının tarafları bağladığını ve icra yoluyla uygulanabildiğini söyler.",
+   "dayanak": "6502 s. Kanun m.70/1-2",
+   "resmi_metin": "MADDE 70- (1) (Değişik cümle:24/3/2022-7392/14 md.) Tüketici hakem heyeti kararları tarafları bağlar. (Ek cümle:10/9/2014-6552/140 md.) Tüketici hakem heyetlerince vekâlet ücreti ödenmesine karar verilemez. […] Tüketici hakem heyetinin kararları, İcra ve İflâs Kanununun ilamların yerine getirilmesi hakkındaki hükümlerine göre yerine getirilir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/hakem-heyeti-karar-baglayici/"
+  },
+  {
+   "id": "hakem-heyeti-itiraz-iki-hafta",
+   "kural": "Kanun genel olarak, Hakem Heyeti kararına, kararın tebliğinden itibaren iki hafta içinde tüketici mahkemesine itiraz edilebileceğini söyler.",
+   "dayanak": "6502 s. Kanun m.70/3",
+   "resmi_metin": "(3) Taraflar, tüketici hakem heyetinin kararlarına karşı tebliğ tarihinden itibaren iki hafta içinde tüketici hakem heyetinin veya tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir. İtiraz, tüketici hakem heyeti kararının icrasını durdurmaz. Ancak talep edilmesi şartıyla hâkim, tüketici hakem heyeti kararının icrasını tedbir yoluyla durdurabilir. […] [24] 2/3/2024 tarihli ve 7499 sayılı Kanunun 37 nci maddesi ile bu fıkrada yer alan “on beş gün” ibaresi “iki hafta” şeklinde değiştirilmiştir.",
+   "sure_tutar": "İki hafta (tebliğden)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/hakem-heyeti-itiraz-iki-hafta/"
+  },
+  {
+   "id": "sinir-ustu-arabuluculuk",
+   "kural": "Kanun genel olarak, Hakem Heyeti sınırının üstündeki tüketici davalarında dava açmadan önce arabulucuya gitmeyi şart koşar.",
+   "dayanak": "6502 s. Kanun m.73/A-1",
+   "resmi_metin": "(1) Tüketici mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. Şu kadar ki, aşağıda belirtilen hususlarda dava şartı olarak arabuluculuğa ilişkin hükümler uygulanmaz: a) Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar b) Tüketici hakem heyeti kararlarına yapılan itirazlar c) 73 üncü maddenin altıncı fıkrasında belirtilen davalar ç) 74 üncü maddede belirtilen davalar d) Tüketici işlemi mahiyetinde olan ve taşınmazın aynından doğan uyuşmazlıklar",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/sinir-ustu-arabuluculuk/"
+  },
+  {
+   "id": "arabuluculuk-ucreti",
+   "kural": "Kanun genel olarak, arabuluculukta anlaşma olsa da olmasa da tüketicinin ödemesi gereken ücretin (iki saatlik tutara kadar) devlet bütçesinden karşılandığını söyler.",
+   "dayanak": "6502 s. Kanun m.73/A-3",
+   "resmi_metin": "(3) Arabuluculuk faaliyeti sonunda taraflara ulaşılamaması, taraflar katılmadığı için görüşme yapılamaması veya tarafların anlaşmaları ya da anlaşamamaları hâlinde tüketicinin ödemesi gereken arabuluculuk ücreti, Adalet Bakanlığı bütçesinden karşılanır. Ancak belirtilen hâllerde arabuluculuk ücreti, Arabuluculuk Asgari Ücret Tarifesinin eki Arabuluculuk Ücret Tarifesinin Birinci Kısmına göre iki saatlik ücret tutarını geçemez.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/arabuluculuk-ucreti/"
+  },
+  {
+   "id": "tuketici-davasi-harc-muaf",
+   "kural": "Kanun genel olarak, tüketicilerin tüketici mahkemesinde açtığı davaların harçtan muaf olduğunu söyler.",
+   "dayanak": "6502 s. Kanun m.73/2",
+   "resmi_metin": "(2) Tüketici mahkemeleri nezdinde Bakanlık, tüketiciler ve tüketici örgütleri tarafından açılan davalar 2/7/1964 tarihli ve 492 sayılı Harçlar Kanununda düzenlenen harçlardan muaftır.",
+   "sure_tutar": "Harç yok",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/tuketici-davasi-harc-muaf/"
+  },
+  {
+   "id": "kart-itiraz-10-gun",
+   "kural": "Kanun genel olarak, kredi kartı ekstresindeki bir işleme son ödeme tarihinden itibaren 10 gün içinde, gerekçesini yazarak bankaya itiraz edilebileceğini söyler.",
+   "dayanak": "5464 s. Banka Kartları ve Kredi Kartları Kanunu m.11 (2. paragraf)",
+   "resmi_metin": "Kredi kartı ile yapılan işlemlere, son ödeme tarihinden itibaren on gün içinde, kart çıkaran kuruluşa başvurmak suretiyle itiraz edilebilir. Kredi kartı hamili, yapacağı başvuruda, hesap özetinin hangi unsurlarına itiraz ettiğini gerekçesiyle belirtmek zorundadır. Süresi içerisinde itiraz edilmeyen hesap özeti kesinleşir. Hesap özetinin kesinleşmesi genel hükümlere göre dava hakkını ortadan kaldırmaz.",
+   "sure_tutar": "10 gün (son ödeme tarihinden)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=5464&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/kart-itiraz-10-gun/"
+  },
+  {
+   "id": "banka-yanit-20-gun",
+   "kural": "Kanun genel olarak, bankanın kart şikâyet ve itirazlarına başvurudan itibaren 20 gün içinde, gerekçeli ve başvurduğun yolla cevap vermesini ister.",
+   "dayanak": "5464 s. Kanun m.11 (1. paragraf)",
+   "resmi_metin": "MADDE 11 – Kart çıkaran kuruluşlar, kart ve ek kart hamillerinin kart kullanımıyla ilgili olarak yapacakları şikâyet ve itiraz başvurularını, başvuru tarihinden itibaren yirmi gün içinde hamilin başvuru yöntemi kullanılarak ve gerekçeli bir şekilde cevaplandırmak zorundadır. Kuruluşlar, kart ve ek kart hamillerinin şikâyet ve itirazlarının ilgili birimlerine kolaylıkla ulaşmasını sağlayacak tedbirleri almakla yükümlüdür.",
+   "sure_tutar": "20 gün",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=5464&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/banka-yanit-20-gun/"
+  },
+  {
+   "id": "kartsiz-islem-ispat-isyerinde",
+   "kural": "Kanun genel olarak, kart numarası verilerek internetten ya da telefonla yapılan işlemlerde anlaşmazlık çıkarsa ispat yükünün iş yerinde olduğunu söyler.",
+   "dayanak": "5464 s. Kanun m.32 (1-2. paragraf)",
+   "resmi_metin": "MADDE 32 – Kart numarası bildirilmek suretiyle üye işyerinden telefon, elektronik ortam, sipariş formu veya diğer iletişim araçları yoluyla yapılan işlemlerden doğacak anlaşmazlıklarda ispat yükü üye işyerine aittir. Kart çıkaran kuruluş ile kart hamili arasında oluşabilecek herhangi bir uyuşmazlık halinde, işlemin hatasız bir şekilde kaydedildiği, hesaba intikal ettirildiği ve herhangi bir teknik yetersizlik veya arıza halinin bulunmadığını ispat etme yükümlülüğü kart çıkaran kuruluşa aittir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=5464&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/kartsiz-islem-ispat-isyerinde/"
+  },
+  {
+   "id": "abonelik-otomatik-uzatma-yok",
+   "kural": "Kanun genel olarak, belirli süreli aboneliğe \"kendiliğinden aynı süre uzar\" diye madde konamayacağını; uzatma için senin isteğin ya da onayın gerektiğini söyler.",
+   "dayanak": "6502 s. Kanun m.52/3",
+   "resmi_metin": "(3) Belirli süreli abonelik sözleşmelerine sözleşmenin belirlenen süre kadar uzayacağına ilişkin hükümler konulamaz; ancak abonelik sözleşmesinin kurulmasından sonra, sözleşmenin sona ereceği tarihe kadar tüketicinin talepte bulunması veya onay vermesi hâlinde abonelik sözleşmesi uzatılabilir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/abonelik-otomatik-uzatma-yok/"
+  },
+  {
+   "id": "abonelik-fesih-hakki",
+   "kural": "Kanun genel olarak, süresiz ya da 1 yıldan uzun aboneliği istediğin zaman sebepsiz ve cezasız bitirebileceğini; iptalin kayıt olmaktan daha zor yapılamayacağını söyler.",
+   "dayanak": "6502 s. Kanun m.52/4; 6502 s. Kanun m.3/1-f (kalıcı veri saklayıcısı tanımı)",
+   "resmi_metin": "(4) Tüketici, belirsiz süreli veya süresi bir yıldan daha uzun olan belirli süreli abonelik sözleşmesini herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin istediği zaman feshetme hakkına sahiptir. Süresi bir yıldan az olan belirli süreli abonelik sözleşmesinde satıcı veya sağlayıcı tarafından sözleşme koşullarında değişiklik yapılması hâlinde de tüketici sözleşmeyi feshedebilir. Fesih bildiriminin kâğıt üzerinde veya kalıcı veri saklayıcısı ile satıcı veya sağlayıcıya yöneltilmiş olması yeterlidir. Satıcı veya sağlayıcı, abonelik sözleşmesinin feshi için sözleşmenin tesis edilmesini sağlayan yöntemden daha ağır koşullar içeren bir yöntem belirleyemez. […] [6502 s. Kanun m.3/1-f] f) Kalıcı veri saklayıcısı: Tüketicinin gönderdiği veya kendisine gönderilen bilgiyi, bu bilginin amacına uygun olarak makul bir süre incelemesine elverecek şekilde kaydedilmesini ve değiştirilmeden kopyalanmasını sağlayan ve bu bilgiye aynen ulaşılmasına imkân veren kısa mesaj, elektronik posta, internet, disk, CD, DVD, hafıza kartı ve benzeri her türlü araç veya ortamı,",
+   "sure_tutar": "Her zaman",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "20.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/abonelik-fesih-hakki/"
+  },
+  {
+   "id": "abonelik-iade-15-gun",
+   "kural": "Kanun genel olarak, abonelik bitince fazla ödenen paranın 15 gün içinde kesintisiz geri ödenmesini ve süresinde kapatılmayan abonelik için ücret istenemeyeceğini söyler.",
+   "dayanak": "6502 s. Kanun m.52/5",
+   "resmi_metin": "(5) Satıcı veya sağlayıcı, tüketicinin aboneliğe son verme isteğini yönetmelikle belirlenen süreler içinde yerine getirmekle yükümlüdür. Aboneliğin belirlenen süreler içinde sona erdirilmediği durumlarda, bu sürelerin bitiminden itibaren mal veya hizmetten yararlanılmış olsa dahi, tüketiciden herhangi bir bedel talep edilemez. Satıcı veya sağlayıcı, fesih bildiriminin hüküm ifade etmesinden itibaren on beş gün içinde tüketici tarafından ödenmiş olan ücretin geri kalan kısmını kesinti yapmaksızın iade etmekle yükümlüdür.",
+   "sure_tutar": "15 gün",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/abonelik-iade-15-gun/"
+  },
+  {
+   "id": "pazaryeri-musteselsil-sorumluluk",
+   "kural": "Kanun genel olarak pazaryerini ön bilgilendirme, kendi kampanyaları ve reklam uyumu konusunda satıcıyla birlikte sorumlu tutar; parayı satıcı adına pazaryeri aldıysa teslim ve cayma (para iadesi) yükümlülüklerinde de birlikte sorumlu tutar. Ama bu ikinci sorumluluk, ürün teslim edildikten sonra para satıcıya aktarıldıysa ve ayıplı ürün ya da ayıplı hizmet haklarında geçerli değildir.",
+   "dayanak": "6502 s. Kanun m.48/6",
+   "resmi_metin": "(6) (Ek:24/3/2022-7392/7 md.) Aracı hizmet sağlayıcısı olarak faaliyet gösterenler aracılık ettikleri mesafeli sözleşmelere ilişkin olarak;[13] a) Tüketiciye ön bilgilendirmenin yapılmasından, teyidinden ve ispatından satıcı veya sağlayıcı ile birlikte müteselsilen, b) Veri girişinin satıcı veya sağlayıcı tarafından yapıldığı durumlar hariç olmak üzere, yönetmelikle belirlenen ön bilgilendirmede bulunması zorunlu hususlardaki eksikliklerden, c) Bu maddede yer alan hususlardan dolayı tüketicilerin satıcı veya sağlayıcılar ile yaptıkları işlemlere ilişkin kayıtların tutulmasından ve istenilmesi hâlinde bu bilgilerin ilgili kamu kurum ve kuruluşları ile tüketicilere verilmesinden, ç) Satıcı veya sağlayıcı ile yaptıkları aracılık hizmetine ilişkin sözleşmeye aykırı uygulamaları nedeniyle satıcı ve sağlayıcıların bu madde hükümlerine aykırı davranmasına sebep oldukları her bir işlemden, d) Satıcı veya sağlayıcı adına bedel tahsil etmesi hâlinde, mal veya hizmetin tüketiciye teslim veya ifası sonrası bedelin satıcıya veya sağlayıcıya aktarıldığı durumlar ile 11 inci ve 15 inci maddelerde yer alan hakların kullanımı hariç olmak üzere teslim veya ifa ile cayma hakkına ilişkin yükümlülüklerden satıcı veya sağlayıcı ile birlikte müteselsilen,[14] e) Satıcı veya sağlayıcı onayı olmaksızın düzenledikleri kampanyalı, promosyonlu veya indirimli satışlarda, sözleşmenin hiç ya da gereği gibi ifa edilmemesinden, f) Ön bilgilendirmede yer alan hususlar ile reklamlarında yer alan bilgilerin uyumlu olmasından ve ispatından, sorumludur.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "pazaryeri-aym-48-6-d",
+   "kural": "Resmî metne göre Anayasa Mahkemesi, pazaryerinin ayıplı mal haklarında birlikte sorumluluk dışında kalmasını sağlayan ibareyi iptal etti; bu iptal 2 Mart 2027'de yürürlüğe girecek.",
+   "dayanak": "6502 s. Kanun m.48/6-d, dipnot 14 (AYM 12.2.2026, E.2024/187, K.2026/42)",
+   "resmi_metin": "d) Satıcı veya sağlayıcı adına bedel tahsil etmesi hâlinde, mal veya hizmetin tüketiciye teslim veya ifası sonrası bedelin satıcıya veya sağlayıcıya aktarıldığı durumlar ile 11 inci ve 15 inci maddelerde yer alan hakların kullanımı hariç olmak üzere teslim veya ifa ile cayma hakkına ilişkin yükümlülüklerden satıcı veya sağlayıcı ile birlikte müteselsilen, […] [14] Anayasa Mahkemesinin 12/2/2026 tarihli ve E.: 2024/187, K.: 2026/42 sayılı Kararı ile bu bentte yer alan “…ile 11 inci…” ibaresi iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra (2/3/2027) yürürlüğe gireceği hüküm altına alınmıştır.",
+   "sure_tutar": "Yürürlük 2.3.2027",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "pazaryeri-6563-aym",
+   "kural": "Resmî metne göre, pazaryerinin satıcının içeriği ve ürünlerindeki hukuka aykırılıktan sorumlu olmadığı kuralı, Anayasa Mahkemesi kararıyla tüketici sözleşmeleri yönünden iptal edildi; iptal 2 Mart 2027'de yürürlüğe girecek.",
+   "dayanak": "6563 s. Elektronik Ticaret Kanunu m.9/1, dipnot 2 (AYM 12.2.2026, E.2024/187, K.2026/42)",
+   "resmi_metin": "(1) Diğer kanunlarda aksine hüküm bulunmadıkça, aracı hizmet sağlayıcı, hizmet sağlayıcı tarafından sunulan içerik ve içeriğe konu mal veya hizmetle ilgili hukuka aykırı hususlardan sorumlu değildir. […] [2] Anayasa Mahkemesinin 12/2/2026 Tarihli ve E.: 2024/187; K.: 2026/42 sayılı Kararı ile bu fıkra “tüketici sözleşmeleri” yönünden iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra (2/3/2027) yürürlüğe gireceği hüküm altına alınmıştır.",
+   "sure_tutar": "Yürürlük 2.3.2027",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6563&MevzuatTertip=5"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "pazaryeri-iade-sorumlulugu",
+   "kural": "Kanun genel olarak, parayı satıcı adına pazaryeri aldıysa, ürün gelmeden vazgeçmede ya da teslim gecikmesi iptalinde; ürün geldikten sonra vazgeçmede ise yalnız vazgeçme bildirimi ulaştığında para henüz satıcıya aktarılmamışsa, paranın 14 günde iadesinden pazaryerini de satıcıyla birlikte sorumlu tutar.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.12/A-7",
+   "resmi_metin": "(7) Satıcı veya sağlayıcı adına bedel tahsil etmesi halinde aracı hizmet sağlayıcı; a) Malın teslimi veya hizmetin ifasından önce tüketicinin cayma hakkını kullanması durumunda cayma hakkının kullanıldığına ilişkin bildirimin kendisine ulaştığı tarihten itibaren, b) Malın tesliminden sonra tüketicinin cayma hakkını kullanması durumunda, cayma bildiriminin kendisine ulaştığı tarih itibarıyla bedel satıcıya aktarılmamışsa cayma hakkına konu malın, iade için öngörülen taşıyıcıya teslim edildiği tarihten veya iade için öngörülenin haricinde bir taşıyıcı ile iade edilmesi durumunda da satıcıya ulaştığı tarihten itibaren,(2) c) Tüketicinin 16 ncı maddede belirtilen sözleşmeyi fesih hakkını kullanması durumunda fesih bildiriminin kendisine ulaştığı tarihten itibaren, on dört gün içinde, tahsil ettiği mal veya hizmet bedeli ile teslimat masraflarının tüketiciye iadesinden, satıcı veya sağlayıcı ile birlikte müteselsilen sorumludur.",
+   "sure_tutar": "14 gün",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/pazaryeri-iade-sorumlulugu/"
+  },
+  {
+   "id": "pazaryeri-talep-sistemi",
+   "kural": "Kanun genel olarak, pazaryerinin cayma, iptal, para iadesi ve teslimat şikâyetlerini iletip takip edebileceğin bir sistemi kesintisiz açık tutmasını ister.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.12/A-1",
+   "resmi_metin": "(1) Aracı hizmet sağlayıcı, platform üzerinden kurulan mesafeli sözleşmelerden doğan hak ve yükümlülüklerin kullanım süresi boyunca tüketicilerin aşağıda belirtilen hususlara ilişkin talep ve bildirimlerini iletebilmelerine ve takip edebilmelerine elverişli bir sistemi kurmak, kesintisiz olarak açık tutmak zorundadır: a) Cayma hakkının kullanıldığına dair bildirim. b) Sözleşmenin feshine dair bildirim. c) Bedel iadesi talebi. ç) Tüketicilerin satıcı veya sağlayıcı ile yaptıkları işlemlere ilişkin kayıtların talebi. d) Teslimat veya ifaya ilişkin talep ve şikayetler.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/pazaryeri-talep-sistemi/"
+  },
+  {
+   "id": "pazaryeri-kampanya-reklam",
+   "kural": "Kanun genel olarak, pazaryerinin satıcının onayı olmadan yaptığı kampanyanın yerine getirilmemesinden ve reklamda söylenenle ön bilgilendirmenin uyumundan sorumlu olduğunu söyler.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.12/A-8,9",
+   "resmi_metin": "(8) Aracı hizmet sağlayıcı, satıcı veya sağlayıcının onayı olmaksızın düzenlediği kampanyalı, promosyonlu veya indirimli satışlara ilişkin olarak aracılık ettiği mesafeli sözleşmelerde kampanya ve benzeri taahhütlerin karşılanmamasının neden olduğu sözleşmenin hiç ya da gereği gibi ifa edilmemesi hallerinden sorumludur. […] (9) Satışa sunulan mal veya hizmete ilişkin platform üzerinden yapılan reklam ve tanıtımlarda taahhüt edilen bilgiler ile ön bilgilendirmede bulunması zorunlu hususların uyumlu olmasından ve ispatından aracı hizmet sağlayıcı sorumludur.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "pazaryeri-kayit-3-yil",
+   "kural": "Kanun genel olarak, pazaryerinin alışveriş kayıtlarını 3 yıl saklamasını ve istenirse tüketiciye vermesini ister.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.12/A-5",
+   "resmi_metin": "(5) Aracı hizmet sağlayıcı, bu Yönetmelikte yer alan hususlardan dolayı tüketicinin satıcı veya sağlayıcılar ile yaptıkları işlemlere ilişkin kayıtların üç yıl boyunca tutulmasından ve istenilmesi halinde bu bilgilerin ilgili kurum ve kuruluşlar ile tüketicilere verilmesinden sorumludur.",
+   "sure_tutar": "3 yıl",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "18.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/pazaryeri-kayit-3-yil/"
+  },
+  {
+   "id": "eticaret-site-kunye-zorunlu",
+   "kural": "Kanun genel olarak, kendi sitesinden satan firmanın resmî adını, kayıt numarasını, adresini, KEP ve e-posta adresini ve telefonunu sitenin ana sayfasındaki \"İletişim\" bölümünde göstermesini ister.",
+   "dayanak": "Elektronik Ticaret Aracı Hizmet Sağlayıcı ve Elektronik Ticaret Hizmet Sağlayıcılar Hakkında Yönetmelik m.5/1; 6563 s. Kanun m.3/1-a",
+   "resmi_metin": "(1) ETHS, kendine ait elektronik ticaret ortamının ana sayfasında doğrudan ulaşılabilecek şekilde “iletişim” başlığı altında aşağıdaki bilgileri eksiksiz olarak bulundurur: a) Tacir için ticaret unvanı, MERSİS numarası ve merkez adresi; esnaf ve sanatkâr için adı ve soyadı, vergi kimlik numarası ve merkez adresi. b) KEP adresi, elektronik posta adresi, telefon numarası ve varsa işletme adı ile tescilli markası. […] (1) Hizmet sağlayıcı, elektronik iletişim araçlarıyla bir sözleşmenin yapılmasından önce; a) Alıcıların kolayca ulaşabileceği şekilde ve güncel olarak tanıtıcı bilgilerini,",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39927&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6563&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/eticaret-site-kunye-zorunlu/"
+  },
+  {
+   "id": "pazaryeri-satici-kunye",
+   "kural": "Kanun genel olarak, pazaryerinde satan firmanın kendi sayfasında resmî adını ya da markasını ve kayıt numarasını göstermesini; adresini, e-postasını ve telefonunu da pazaryerine bildirmesini ister.",
+   "dayanak": "Elektronik Ticaret Aracı Hizmet Sağlayıcı ve Elektronik Ticaret Hizmet Sağlayıcılar Hakkında Yönetmelik m.5/2, m.5/4",
+   "resmi_metin": "(2) (Değişik:RG-8/3/2025-32835) Elektronik ticaret pazar yerinde satış yapan ve tacir veya esnaf ve sanatkâr olan ETHS, ETAHS tarafından kendine tahsis edilen alanda aşağıdaki bilgileri eksiksiz olarak bulundurur: a) Ticaret unvanı, işletme adı veya tescilli marka bilgilerinden en az biri. b) Esnaf ve sanatkâr için vergi kimlik numarası, tacirler için MERSİS numarası. […] (4) (Değişik:RG-8/3/2025-32835) Elektronik ticaret pazar yerinde satış yapan; a) Tacir veya esnaf ve sanatkâr olan ETHS, merkez adresini, elektronik posta adresini ve telefon numarasını, b) Tacir veya esnaf ve sanatkâr olmayan ETHS, adı, soyadı, T.C. kimlik numarası, elektronik posta adresi ve telefon numarasını, ETAHS’ye bildirmekle yükümlüdür.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39927&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/pazaryeri-satici-kunye/"
+  },
+  {
+   "id": "on-bilgi-satici-kimlik-iletisim",
+   "kural": "Kanun genel olarak, internetten satan firmanın, sen satın almadan önce adını, kayıt numarasını, açık adresini, telefonunu ve vazgeçme bildirimini nereye göndereceğini sana bildirmesini ister.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.5/1-b, c, ğ",
+   "resmi_metin": "(1) Tüketici, mesafeli sözleşmenin kurulmasından ya da buna karşılık gelen herhangi bir teklifi kabul etmeden önce, aşağıdaki hususların tamamını içerecek şekilde satıcı veya sağlayıcı tarafından bilgilendirilmek zorundadır. […] b) (Değişik:RG-23/8/2022-31932) (1) Satıcı veya sağlayıcı ile aracı hizmet sağlayıcının adı veya unvanı, MERSİS numarası veya vergi kimlik numarası, […] c) (Değişik:RG-23/8/2022-31932) (1) Tüketicinin satıcı veya sağlayıcı ve aracı hizmet sağlayıcı ile hızlı bir şekilde irtibat kurmasına imkan veren açık adres, telefon numarası ve benzeri iletişim bilgileri ile varsa satıcı veya sağlayıcının adına ya da hesabına hareket edenin kimliği ve adresi, […] ğ) Cayma bildiriminin yapılacağı açık adres, faks numarası veya elektronik posta bilgileri,",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/on-bilgi-satici-kimlik-iletisim/"
+  },
+  {
+   "id": "cayma-pazaryerine-bildirim-yeterli",
+   "kural": "Kanun genel olarak, pazaryerinden aldığın üründe vazgeçtiğini satıcı yerine doğrudan pazaryerine yazılı ya da e-posta gibi saklanabilen bir yolla bildirmenin de yeterli olduğunu söyler.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.11/1; 6502 s. Kanun m.3/1-f (kalıcı veri saklayıcısı tanımı)",
+   "resmi_metin": "(1) Cayma hakkının kullanıldığına dair bildirimin cayma hakkı süresi dolmadan, yazılı olarak veya kalıcı veri saklayıcısı ile (Değişik ibare:RG-23/8/2022-31932) (1) satıcı, sağlayıcı veya aracı hizmet sağlayıcıya yöneltilmesi yeterlidir. […] [6502 s. Kanun m.3/1-f] f) Kalıcı veri saklayıcısı: Tüketicinin gönderdiği veya kendisine gönderilen bilgiyi, bu bilginin amacına uygun olarak makul bir süre incelemesine elverecek şekilde kaydedilmesini ve değiştirilmeden kopyalanmasını sağlayan ve bu bilgiye aynen ulaşılmasına imkân veren kısa mesaj, elektronik posta, internet, disk, CD, DVD, hafıza kartı ve benzeri her türlü araç veya ortamı,",
+   "sure_tutar": "Süre dolmadan bildirim",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "20.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-pazaryerine-bildirim-yeterli/"
+  },
+  {
+   "id": "hakem-heyeti-karsi-taraf-bilgisi",
+   "kural": "Kanun genel olarak, Hakem Heyeti başvurusunda kendi bilgilerinin yanında şikâyet ettiğin firmanın bilgilerini de yazmanı ister; bir bilgi eksikse Heyet sana tamamlaman için yazıyla 7 gün verir.",
+   "dayanak": "Tüketici Hakem Heyetleri Yönetmeliği m.11/3, m.11/5",
+   "resmi_metin": "(3) Başvuruda, başvuru sahibinin; adı, soyadı veya unvanı, Türkiye Cumhuriyeti vatandaşları için T.C. kimlik numarası, diğer ülke vatandaşları için pasaport numarası ya da yabancı kimlik numarası, başvuru sahibinin tüketici olmaması durumunda ise vergi kimlik numarası, adresi ve varsa diğer iletişim bilgileri ile varsa vekilinin adı, soyadı, vergi kimlik numarası ile adresi, uyuşmazlık konusu, talebi ve Türk Lirası cinsinden uyuşmazlık değeri ile şikayet edilene ilişkin bilgilere yer verilmesi zorunludur. […] (5) Üçüncü fıkra uyarınca başvuruda bulunması gereken zorunlu bilgilerde eksiklik ya da tutarsızlık bulunması durumunda, tüketici hakem heyeti başkanı tarafından yazılı olarak yedi gün süre verilmek suretiyle başvuru sahibinden ek bilgi veya belge istenir.",
+   "sure_tutar": "Eksik bilgi için 7 gün",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.39730.pdf"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/hakem-heyeti-karsi-taraf-bilgisi/"
+  },
+  {
+   "id": "hakem-heyeti-bilgi-isteme",
+   "kural": "Kanun genel olarak, Hakem Heyetinin gereken bilgi ve belgeleri taraflardan ve başka kurumlardan isteyebileceğini, istenen belge süresinde verilmezse eldeki belgelere göre karar verileceğini söyler.",
+   "dayanak": "Tüketici Hakem Heyetleri Yönetmeliği m.13/1, 5, 7; 6502 s. Kanun m.69/1",
+   "resmi_metin": "(1) Tüketici hakem heyeti başkanı tarafından, tüketici uyuşmazlığı konusuna ilişkin her türlü bilgi ve belge taraflardan istenir; ihtiyaç duyulması halinde ilgili kişi, kurum ve kuruluşlardan bilgi veya belge istenebilir. […] (5) İstenen bilgi ve belgelerin sunulması için tebliğ tarihinden itibaren en fazla otuz gün süre verilir. […] (7) İstenen bilgi ve belgelerin verilen süre içinde sunulmaması halinde dosyadaki mevcut bilgi ve belgeler üzerinden karar verilir. […] (1) Tüketici hakem heyetleri uyuşmazlık konusuna ilişkin her türlü bilgi ve belgeyi taraflardan, ilgili kurum veya kuruluşlardan isteyebilir.",
+   "sure_tutar": "Belge için en çok 30 gün (uzatılabilir)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.39730.pdf",
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "kargo-firmasi-hasar-sorumlulugu",
+   "kural": "Kanun genel olarak, kayıtlı gönderi kaybolur, çalınır ya da hasar görürse sorumluluğun kargo firmasında olduğunu söyler; gönderen yanlış bilgi verdiyse sorumluluk gönderendedir.",
+   "dayanak": "Posta Hizmetlerinin Sunulmasına İlişkin Yönetmelik m.18/4",
+   "resmi_metin": "(4) Mücbir sebepler dışında ve ilgili mevzuat hükümleri saklı kalmak kaydıyla, kayıtlı gönderilerin kaybı, çalınması veya hasarı hâlinde sorumluluk hizmet sağlayıcısına aittir. Kullanıcı tarafından yanlış/yanıltıcı beyan verilmesi ve/veya posta gönderisinin hizmet sağlayıcısının hizmet sunum sözleşmesinde belirttiği şartlara aykırılık teşkil etmesinden dolayı meydana gelebilecek hasarlarda sorumluluk kullanıcıya aittir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19739&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/kargo-firmasi-hasar-sorumlulugu/"
+  },
+  {
+   "id": "kargo-hasar-bildirimi-teslimde",
+   "kural": "Kanun genel olarak, kargoda dışarıdan görülen hasarın en geç teslim anında, görülmeyen hasarın da teslimden sonra 7 gün içinde kargo firmasına bildirilmesini ister; bildirilmezse eşya sağlam teslim edilmiş sayılır.",
+   "dayanak": "6102 s. Türk Ticaret Kanunu m.889/1, 2, 4, 5",
+   "resmi_metin": "(1) Eşyanın zıyaı veya hasara uğramış olduğu açıkça görülüyorsa, gönderen veya gönderilen en geç teslim anına kadar zıyaı veya hasarı bildirmezlerse, eşyanın sözleşmeye uygun olarak teslim edildiği varsayılır. […] (2) Birinci fıkradaki karine, zıya veya hasarın açıkça görünmemesi ve eşyanın tesliminden sonra yedi gün içinde bildirilmemesi hâlinde de geçerlidir. […] (4) Teslimden sonra yapılan bildirimin yazılı olması şarttır. Bildirim, telekomünikasyon araçları yardımıyla da yapılabilir. […] (5) Zıya, hasar veya gecikme teslim sırasında bildirilirse, bu bildirimin yukarıdaki hükümlere uygun olarak eşyayı teslim edene yapılması yeterlidir.",
+   "sure_tutar": "Teslim anı; görünmeyen hasarda 7 gün",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6102&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/kargo-hasar-bildirimi-teslimde/"
+  },
+  {
+   "id": "ispat-yuku-genel",
+   "kural": "Kanun genel olarak, kanunda başka bir kural yoksa bir şeyi ileri süren kişinin onu kanıtlaması gerektiğini söyler.",
+   "dayanak": "4721 s. Türk Medeni Kanunu m.6",
+   "resmi_metin": "Madde 6 - Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=4721&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "banka-karti-da-kart-sayilir",
+   "kural": "Kanun genel olarak, banka kartını (hesabındaki parayla ödeyen kart) da kredi kartı gibi kart sayar; bankanın kart şikâyetlerine 20 gün içinde cevap verme kuralı kart sahiplerinin hepsi için yazılmıştır.",
+   "dayanak": "5464 s. Banka Kartları ve Kredi Kartları Kanunu m.3/d, j; m.11 (1. paragraf)",
+   "resmi_metin": "d) Banka kartı: Mevduat hesabı veya özel carî hesapların kullanımı dahil bankacılık hizmetlerinden yararlanmayı sağlayan kartı, […] j) Kart hamili: Banka kartı veya kredi kartı hizmetlerinden yararlanan gerçek veya tüzel kişiyi, […] MADDE 11 – Kart çıkaran kuruluşlar, kart ve ek kart hamillerinin kart kullanımıyla ilgili olarak yapacakları şikâyet ve itiraz başvurularını, başvuru tarihinden itibaren yirmi gün içinde hamilin başvuru yöntemi kullanılarak ve gerekçeli bir şekilde cevaplandırmak zorundadır.",
+   "sure_tutar": "20 gün (cevap)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=5464&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/banka-karti-da-kart-sayilir/"
+  },
+  {
+   "id": "odeme-yetkisiz-islem-13-ay",
+   "kural": "Kanun genel olarak, onaylamadığın ya da yanlış yapılan bir ödemeyi öğrenir öğrenmez ödeme kuruluşuna (ör. dijital cüzdan, ödeme uygulaması) bildirip düzeltilmesini isteyebileceğini, bunun en geç işlemden 13 ay içinde yapılması gerektiğini söyler.",
+   "dayanak": "Ödeme Hizmetleri ve Elektronik Para İhracı ile Ödeme Hizmeti Sağlayıcıları Hakkında Yönetmelik m.54/1; 6493 s. Kanun",
+   "resmi_metin": "(1) Müşteri, yetkilendirmediği veya hatalı gerçekleştirilmiş ödeme işlemini öğrendiği andan itibaren ödeme hizmeti sağlayıcısına gecikmeksizin bildirmek suretiyle işlemin düzeltilmesini isteyebilir. Düzeltme talebi, her halükarda ödeme işleminin gerçekleştirilmesinden itibaren on üç ay içinde yapılır. Ödeme hizmeti sağlayıcısı tarafından ödeme işlemine ilişkin bu Yönetmelikte belirtilen tüm bilgilerin müşteriye sağlanmamış olması halinde, müşteri bu süreyle bağlı olmaksızın her zaman düzeltme talep edebilir. Bu fıkra kapsamındaki bildirimlerin yazılı olarak veya uzaktan iletişim aracı ile yapılması ve bildirimlere ilişkin kayıtların kuruluş tarafından saklanması esastır.",
+   "sure_tutar": "Gecikmeksizin; en geç 13 ay",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39080&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/odeme-yetkisiz-islem-13-ay/"
+  },
+  {
+   "id": "odeme-yetkisiz-islem-ispat-iade",
+   "kural": "Kanun genel olarak, onaylamadığın bir ödemede işlemi senin onayladığını kanıtlama işinin ödeme kuruluşunda olduğunu; izinsiz ya da hatalı işlem kanıtlanırsa paranın hemen geri verilmesi gerektiğini söyler.",
+   "dayanak": "Ödeme Hizmetleri ve Elektronik Para İhracı ile Ödeme Hizmeti Sağlayıcıları Hakkında Yönetmelik m.54/2-3",
+   "resmi_metin": "(2) Müşterinin gerçekleşmiş bir ödeme işlemini yetkilendirmediğini veya işlemin doğru bir şekilde gerçekleşmediğini iddia etmesi durumunda, bu işlemin müşteri tarafından onaylandığını, doğru bir şekilde kaydedildiğini, hesaplara işlendiğini ve sunduğu hizmetlerde yaşanan teknik bir arıza veya sorundan etkilenmediğini ispat yükümlülüğü, ödeme hizmeti sağlayıcısına aittir. […] (3) Birinci fıkra kapsamında yapılan düzeltme talebi, ödeme hizmeti sağlayıcısı tarafından mümkün olan en kısa süre içerisinde yerine getirilir. […] Ödeme işleminin müşteri tarafından yetkilendirilmeksizin ya da hatalı olarak gerçekleştiğinin ispatı durumunda, gönderenin ödeme hizmeti sağlayıcısı bu ödeme işlemine ilişkin tutarı derhal gönderene iade etmek veya borçlandırılan ödeme hesabını eski durumuna getirmekle yükümlüdür.",
+   "sure_tutar": "Derhal iade",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39080&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/odeme-yetkisiz-islem-ispat-iade/"
+  },
+  {
+   "id": "odeme-araci-kayip-calinti-250-tl",
+   "kural": "Kanun genel olarak, ödeme aracın kaybolur ya da çalınırsa, bunu bildirmeden önceki 24 saatte yapılan izinsiz işlemlerin en çok 250 TL'sinden senin sorumlu olduğunu, bildirdikten sonrakilerden sorumlu olmadığını söyler.",
+   "dayanak": "Ödeme Hizmetleri ve Elektronik Para İhracı ile Ödeme Hizmeti Sağlayıcıları Hakkında Yönetmelik m.54/4",
+   "resmi_metin": "(4) Kayıp veya çalıntı bir ödeme aracının kullanılması ya da müşteri güvenlik bilgilerinin gereği gibi muhafaza edilmemesi nedeniyle ödeme aracının başkaları tarafından kullanılması durumunda, gönderen, 53 üncü maddenin dördüncü fıkrası uyarınca yaptığı bildirimden önceki yirmidört saat içinde gerçekleşen yetkilendirmediği ödeme işlemlerinden doğan zararın ikiyüzelli Türk Lirasına kadar olan bölümünden sorumludur. Gönderen, 53 üncü maddenin dördüncü fıkrası uyarınca yaptığı bildirimden sonra gerçekleşen yetkilendirmediği ödeme işlemlerinden sorumlu tutulamaz.",
+   "sure_tutar": "24 saat; en çok 250 TL",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39080&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/odeme-araci-kayip-calinti-250-tl/"
+  },
+  {
+   "id": "tbb-hakem-heyeti",
+   "kural": "Kanun genel olarak, Türkiye Bankalar Birliğinin bankalarla müşterileri arasındaki anlaşmazlıklar için bir hakem heyeti kurmasını ister; bu yol Tüketici Hakem Heyeti gibi diğer başvuru haklarını kaldırmaz.",
+   "dayanak": "5411 s. Bankacılık Kanunu m.80/j",
+   "resmi_metin": "Madde 80 — Kuruluş birlikleri; […] j) 4077 sayılı Tüketicinin Korunması Hakkında Kanun hükümleri ve diğer kanunlarla tanınmış müracaat hakları saklı kalmak kaydıyla üyeler ve bireysel müşterileri arasındaki ihtilafların değerlendirilmesi ve çözüme kavuşturulmasını temin etmek üzere hazırlayacakları ve Kurulca onaylanan usûl ve esaslar dâhilinde hakem heyeti oluşturmak, ile görevli ve yetkilidir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=5411&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/tbb-hakem-heyeti/"
+  },
+  {
+   "id": "todeb-hakem-heyeti",
+   "kural": "Kanun genel olarak, ödeme ve elektronik para kuruluşlarının birliğinin bu kuruluşlarla müşterileri arasındaki anlaşmazlıklar için bir hakem heyeti kurmasını ister; bu yol Tüketici Hakem Heyeti gibi diğer başvuru haklarını kaldırmaz.",
+   "dayanak": "6493 s. Kanun Ek m.1/2-ğ",
+   "resmi_metin": "(2) Birlik; […] ğ) 7/11/2013 tarihli ve 6502 sayılı Tüketicinin Korunması Hakkında Kanun hükümleri ve diğer kanunlarla tanınmış müracaat hakları saklı kalmak kaydıyla üyeler ve bireysel müşterileri arasındaki ihtilafların değerlendirilmesi ve çözüme kavuşturulmasını temin etmek üzere hazırlayacağı ve Bankaca onaylanan usul ve esaslar dâhilinde hakem heyeti oluşturmak,",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6493&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/todeb-hakem-heyeti/"
+  },
+  {
+   "id": "ilamli-icra-7-gun",
+   "kural": "Kanun genel olarak, para ödemeye dair bir karar icra dairesine verilince borçluya 7 gün içinde ödemesini söyleyen bir yazı gönderildiğini, ödemezse zorla tahsil edileceğini söyler; bunun için herhangi bir icra dairesine başvurulabilir.",
+   "dayanak": "2004 s. İcra ve İflas Kanunu m.32/1, m.34, m.35",
+   "resmi_metin": "Para borcuna veya teminat verilmesine dair olan ilam icra dairesine verilince icra memuru borçluya bir icra emri tebliğ eder. Bu emirde 24 üncü maddede yazılanlardan başka hükmolunan şeyin cinsi ve miktarı gösterilir ve nihayet yedi gün içinde ödenmesi ve bu müddet içinde borç ödenmez veya hükmolunan teminat verilmezse icra mahkemesi nden veya istinaf veya temyiz yahut iadei muhakeme yolu ile ait olduğu mahkemeden icranın geri bırakılmasına dair bir karar getirilmedikçe cebri icra yapılacağı ve bu müddet içinde 74 üncü madde mucibince mal beyanında bulunması ve bulunmazsa hapis ile tazyik olunacağı, mal beyanında bulunmaz veya hakikata muhalif beyanda bulunursa hapis ile cezalandırılacağı ihtar edilir. […] Madde 34 – İlamların icrası her icra dairesinden talep olunabilir. […] Takip, ilamın icra dairesine tevdii ile başlar.",
+   "sure_tutar": "7 gün",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=2004&MevzuatTertip=3"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/ilamli-icra-7-gun/"
+  },
+  {
+   "id": "servis-teslim-belgesi-ve-fis",
+   "kural": "Kanun genel olarak, servisin ürünü teslim alırken sana bir teslim belgesi, geri verirken de arızayı ve yapılan işlemi yazan bir servis fişi vermesini ister; istersen kâğıt olarak verilmelidir.",
+   "dayanak": "Satış Sonrası Hizmetler Yönetmeliği m.11/1, 2, 6",
+   "resmi_metin": "(1) Servis istasyonlarının, kendilerine kargo ile gönderilen arızalı mallar hariç olmak üzere, kendilerine teslim edilen veya kendileri tarafından teslim alınan arızalı mallar ile ilgili olarak malın teslim alındığına dair aşağıdaki bilgileri içeren bir belge düzenlemesi zorunludur: […] (2) Servis istasyonlarının, tüketicilere teslim edilen mallarla ilgili olarak aşağıdaki bilgileri içeren servis fişini tekemmül ettirmesi ve tüketicilere vermesi zorunludur: […] c) Malın arızasına ve yapılan işlemlere ilişkin bilgi, […] (6) (Ek:RG-5/11/2020-31295) (2) Malın teslim alındığına dair belge ve servis fişi kalıcı veri saklayıcısıyla da tüketiciye verilebilir. Tüketicinin talep etmesi halinde kâğıt üzerinde yazılı olarak verilmesi zorunludur.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19783&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/servis-teslim-belgesi-ve-fis/"
+  },
+  {
+   "id": "kullanim-hatasi-rapor-zorunlu",
+   "kural": "Kanun genel olarak, ürün kullanma kılavuzuna aykırı kullanıldığı için bozulduysa garantideki ücretsiz onarım ve değişim kurallarının uygulanmadığını; ama bunun servisin raporuyla belirlenmesi ve raporun bir kopyasının sana verilmesi gerektiğini söyler.",
+   "dayanak": "Garanti Belgesi Yönetmeliği m.11/1-3",
+   "resmi_metin": "(1) Tüketicinin malı tanıtma ve kullanma kılavuzunda yer alan hususlara aykırı olarak kullanmasından kaynaklanan arızalar hakkında 8 inci ve 9 uncu madde hükümleri uygulanmaz. […] (2) Arızalarda kullanım hatasının bulunup bulunmadığının, yetkili servis istasyonları, yetkili servis istasyonunun mevcut olmaması halinde sırasıyla; malın satıcısı, ithalatçısı veya üreticisinden birisi tarafından mala ilişkin azami tamir süresi içerisinde düzenlenen raporla belirlenmesi ve bu raporun bir nüshasının tüketiciye verilmesi zorunludur. […] (3) Tüketiciler, ikinci fıkrada belirtilen rapora ilişkin olarak bilirkişi tarafından tespit yapılması talebiyle uyuşmazlığın parasal değerini dikkate alarak tüketici hakem heyetine veya tüketici mahkemesine başvurabilir.",
+   "sure_tutar": "Rapor azami tamir süresi içinde",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19782&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/kullanim-hatasi-rapor-zorunlu/"
+  },
+  {
+   "id": "garanti-belgesi-ekli-liste",
+   "kural": "Kanun genel olarak, yönetmeliğin ekindeki listede yer alan yeni ürünler için garanti belgesi verilmesini, bunu vermenin satıcının sorumluluğunda olduğunu ve faturanın garanti belgesi yerine geçmediğini söyler.",
+   "dayanak": "Garanti Belgesi Yönetmeliği m.5/1-3",
+   "resmi_metin": "(1) (Değişik:RG-5/11/2020-31295) (1) Üretici ve ithalatçılar, tüketicilere yönelik ürettikleri veya ithal ettikleri, bu Yönetmeliğe ekli listede yer alan kullanılmamış mallar için bu Yönetmelik hükümlerine uygun olarak anlaşılabilir bir dilde, açık, sade ve okunabilir bir şekilde garanti belgesi düzenlemek zorundadırlar. […] (2) (Değişik:RG-5/11/2020-31295) (1) Garanti belgesinin tekemmül ettirilerek tüketiciye verilmesi sorumluluğu ve bu sorumluluğun yerine getirildiğinin ispatı satıcıya aittir. […] (3) Satılan mala ilişkin olarak düzenlenen faturalar garanti belgesi yerine geçmez.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19782&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/garanti-belgesi-ekli-liste/"
+  },
+  {
+   "id": "sahte-urun-marka-sucu",
+   "kural": "Kanun genel olarak, başkasının markasını taklit eden ürünü satmayı ya da satışa koymayı hapis ve para cezası gerektiren bir suç sayar; bunun için marka sahibinin şikâyeti gerekir.",
+   "dayanak": "6769 s. Sınai Mülkiyet Kanunu m.30/1, 5, 6",
+   "resmi_metin": "(1) Başkasına ait marka hakkına iktibas veya iltibas suretiyle tecavüz ederek mal üreten veya hizmet sunan, satışa arz eden veya satan, ithal ya da ihraç eden, ticari amaçla satın alan, bulunduran, nakleden veya depolayan kişi bir yıldan üç yıla kadar hapis ve yirmi bin güne kadar adli para cezası ile cezalandırılır. […] (5) Bu maddede yer alan suçlardan dolayı cezaya hükmedebilmek için markanın Türkiye’de tescilli olması şarttır. […] (6) Bu maddede yer alan suçların soruşturulması ve kovuşturulması şikâyete bağlıdır.",
+   "sure_tutar": "1–3 yıl hapis + adli para cezası",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6769&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": null
+  },
+  {
+   "id": "skt-gecmis-gida",
+   "kural": "Kanun genel olarak, son tüketim tarihi geçmiş gıdayı güvenilir olmayan gıda sayar ve böyle gıdayı satışa sunan iş yerine para cezası verilmesini söyler.",
+   "dayanak": "Türk Gıda Kodeksi Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği m.27/1; 5996 s. Kanun m.41/1-d",
+   "resmi_metin": "Son tüketim tarihi geçmiş olan gıdalar, 5996 sayılı Kanunun 21 inci maddesinin birinci fıkrasının (a), (b), (c) ve (ç) bentlerine göre güvenilir olmayan gıda olarak kabul edilir. […] d) Resmî kontrol sonucu bozulduğu, kokuştuğu, ambalajı ürüne zarar verecek şekilde hasar gördüğü, son tüketim tarihi geçtiği tespit edilen ürünlerin piyasada bulunması, satışa veya tüketime sunulması hâlinde işyeri sahiplerine bin Türk Lirası idarî para cezası verilir. Ürünlere el konularak mülkiyetinin kamuya geçirilmesine karar verilir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=23282&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=5996&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/skt-gecmis-gida/"
+  },
+  {
+   "id": "fiyat-etiketi-kasa-farki",
+   "kural": "Kanun genel olarak, etikette ya da fiyat listesinde yazan fiyat ile kasada istenen fiyat farklıysa tüketicinin lehine olan, yani ucuz olan fiyatın uygulanmasını ister; bunu Bakanlık, belediyeler ve ilgili odalar denetler.",
+   "dayanak": "6502 s. Kanun m.54/2, m.54/4; Fiyat Etiketi Yönetmeliği m.10/1",
+   "resmi_metin": "(2) Etiket, tarife ve fiyat listelerinde belirtilen fiyat ile kasa fiyatı arasında fark olması durumunda tüketici lehine olan fiyat uygulanır. […] (4) Bakanlık, belediyeler ve ilgili odalar, bu madde hükümlerinin uygulanması ve izlenmesine ilişkin işleri yürütmekle görevlidirler. […] (1) Malın satış fiyatı ile kasa fiyatı arasında fark olması durumunda tüketici lehine olan fiyat uygulanır.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19819&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/fiyat-etiketi-kasa-farki/"
+  },
+  {
+   "id": "indirim-oncesi-fiyat-ispat",
+   "kural": "Kanun genel olarak, indirimli satışta eski ve yeni fiyatın birlikte gösterilmesini, ürünün gerçekten eskisinden ucuza satıldığını kanıtlama işinin de satıcıda olduğunu söyler.",
+   "dayanak": "6502 s. Kanun m.54/3",
+   "resmi_metin": "(3) İndirimli satışa konu edilen mal veya hizmetlerin indirimli satış fiyatı, indirimden önceki fiyatı, tarife ve fiyat listeleri ile etiketlerinde gösterilir. İndirimli satışa konu edilen mal veya hizmetlerin indirimden önceki fiyattan daha düşük fiyatla satışa sunulduğunun ispatı satıcı veya sağlayıcıya aittir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/indirim-oncesi-fiyat-ispat/"
+  },
+  {
+   "id": "reklam-iddia-ispat",
+   "kural": "Kanun genel olarak, reklamda söylenen şeylerin doğru olduğunu kanıtlama işinin reklamı veren firmada olduğunu söyler.",
+   "dayanak": "6502 s. Kanun m.61/6",
+   "resmi_metin": "(6) Reklam verenler ticari reklamlarında yer alan iddiaların doğruluğunu ispatla yükümlüdür.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/reklam-iddia-ispat/"
+  },
+  {
+   "id": "cayma-istisnalar-tam-liste",
+   "kural": "Kanun genel olarak, 14 gün içinde sebepsiz vazgeçilemeyecek alışverişleri tek tek sayar; bu listede \"kampanyalı\" ya da \"indirimli\" ürün diye bir madde yoktur.",
+   "dayanak": "Mesafeli Sözleşmeler Yönetmeliği m.15/1",
+   "resmi_metin": "(1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz: a) Fiyatı finansal piyasalardaki dalgalanmalara bağlı olarak değişen ve satıcı veya sağlayıcının kontrolünde olmayan mal veya hizmetlere ilişkin sözleşmeler. b) Tüketicinin istekleri veya kişisel ihtiyaçları doğrultusunda hazırlanan mallara ilişkin sözleşmeler. c) Çabuk bozulabilen veya son kullanma tarihi geçebilecek malların teslimine ilişkin sözleşmeler. ç) Tesliminden sonra ambalaj, bant, mühür, paket gibi koruyucu unsurları açılmış olan mallardan; iadesi sağlık ve hijyen açısından uygun olmayanların teslimine ilişkin sözleşmeler. d) Tesliminden sonra başka ürünlerle karışan ve doğası gereği ayrıştırılması mümkün olmayan mallara ilişkin sözleşmeler. e) Malın tesliminden sonra ambalaj, bant, mühür, paket gibi koruyucu unsurları açılmış olması halinde maddi ortamda sunulan kitap, dijital içerik ve bilgisayar sarf malzemelerine ilişkin sözleşmeler. f) Abonelik sözleşmesi kapsamında sağlananlar dışında, gazete ve dergi gibi süreli yayınların teslimine ilişkin sözleşmeler. g) Belirli bir tarihte veya dönemde yapılması gereken, konaklama, eşya taşıma, araba kiralama, yiyecek-içecek tedariki ve eğlence veya dinlenme amacıyla yapılan boş zamanın değerlendirilmesine ilişkin sözleşmeler. ğ) Elektronik ortamda anında ifa edilen hizmetler veya tüketiciye anında teslim edilen gayrimaddi mallara ilişkin sözleşmeler. h) Cayma hakkı süresi sona ermeden önce, tüketicinin onayı ile ifasına başlanan hizmetlere ilişkin sözleşmeler. ı) (Ek:RG-23/8/2022-31932) (2) (Danıştay Onuncu Dairesinin 6/5/2026 tarihli ve E.:2022/5534; K.:2026/2753 sayılı kararı ile iptal bent: 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanununa göre tescili zorunlu olan taşınırlar ile kayıt veya tescil zorunluluğu bulunan insansız hava araçlarına ilişkin sözleşmeler. ) i) (Ek:RG-23/8/2022-31932) (2) (Mülga:RG-24/5/2025-32909) (4) j) (Ek:RG-23/8/2022-31932) (2) (Danıştay Onuncu Dairesinin 6/5/2026 tarihli ve E.:2022/5534; K.:2026/2753 sayılı kararı ile iptal bent: Canlı müzayede şeklinde açık artırma yoluyla akdedilen sözleşmeler. ) k) (Ek:RG-23/8/2022-31932) (2) (Danıştay Onuncu Dairesinin 6/5/2026 tarihli ve E.:2022/5534; K.:2026/2753 sayılı kararı ile iptal bent: Tanıtma ve kullanma kılavuzunda satıcı veya yetkili servis tarafından kurulum veya montajının yapılacağı belirtilen mallardan kurulum ya da montajı yapılanlara ilişkin sözleşmeler. )",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.20237.pdf"
+   ],
+   "son_kontrol": "19.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/cayma-istisnalar-tam-liste/"
+  },
+  {
+   "id": "sikayet-savcilik-kolluk",
+   "kural": "Kanun genel olarak, bir suçla ilgili şikâyetin Cumhuriyet Başsavcılığına ya da kolluğa (polis, jandarma) yapılabileceğini söyler; şikâyet yazılı yapılabilir ya da sözlü anlatılıp tutanağa geçirilebilir.",
+   "dayanak": "5271 s. Ceza Muhakemesi Kanunu m.158/1, m.158/5",
+   "resmi_metin": "Madde 158 – (1) Suça ilişkin ihbar veya şikâyet, Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir. […] (5) İhbar veya şikâyet yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir.",
+   "sure_tutar": "",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5271.pdf"
+   ],
+   "son_kontrol": "22.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/sikayet-savcilik-kolluk/"
+  },
+  {
+   "id": "dolandiricilik-tanim",
+   "kural": "Kanun genel olarak, birini hileyle kandırıp onun zararına kendine ya da başkasına yarar sağlamayı dolandırıcılık sayar ve hapis cezasıyla cezalandırır.",
+   "dayanak": "5237 s. Türk Ceza Kanunu m.157/1",
+   "resmi_metin": "Madde 157- (1) Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye bir yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası verilir.",
+   "sure_tutar": "1–5 yıl hapis ve adlî para cezası",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5237.pdf"
+   ],
+   "son_kontrol": "22.11.2026",
+   "sayfa": "https://hakkinial.github.io/kural/dolandiricilik-tanim/"
+  },
+  {
+   "id": "dolandiricilik-bilisim-banka",
+   "kural": "Kanun genel olarak, dolandırıcılık bilgisayar ve internet gibi bilişim sistemleri ya da bankalar araç olarak kullanılarak yapılırsa bunu daha ağır cezalı bir suç (nitelikli dolandırıcılık) sayar.",
+   "dayanak": "5237 s. Türk Ceza Kanunu m.158/1-f",
+   "resmi_metin": "Madde 158- (1) Dolandırıcılık suçunun; […] f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle, […] İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.",
+   "sure_tutar": "3–10 yıl hapis (f bendinde alt sınır 4 yıl)",
+   "kaynak": [
+    "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5237.pdf"
+   ],
+   "son_kontrol": "22.11.2026",
+   "sayfa": null
+  }
+ ]
+}
